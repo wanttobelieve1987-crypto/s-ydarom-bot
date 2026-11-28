@@ -458,7 +458,8 @@
   "https://www.bbc.co.uk/sport/football/articles/ck1ewjw1qqn7o?at_medium=RSS&at_campaign=rss",
   "https://www.walfoot.be/news/2026-11-28/pire-que-la-jupiler-league-un-nouvel-entraneur-de-ligue-1-prend-la-porte",
   "https://www.bbc.co.uk/sport/football/articles/cjzx97dz149qo?at_medium=RSS&at_campaign=rss",
-  "https://www.kicker.de/bochum-feiert-zwei-matchwinner-und-sucht-die-balance-1275901/artikel#omrss"
+  "https://www.kicker.de/bochum-feiert-zwei-matchwinner-und-sucht-die-balance-1275901/artikel#omrss",
+  "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -919,10 +920,10 @@
   "celtic defend head of security amid green brigade row",
   "pire que la jupiler league un nouvel entraîneur de ligue 1 prend la porte",
   "ranking the premier league s ultimate free kick specialists",
-  "bochum feiert zwei matchwinner und sucht die balance"
+  "bochum feiert zwei matchwinner und sucht die balance",
+  "european football kimmich red card for hair pull in goalless draw caps bayern s bad week"
  ],
  "recent": [
-  "🧤 Куртуа продлил контракт с «Реалом» до 2028 года — и ему всего 34",
   "⚽ Компани вернулся, а «Бавария» потеряла очки, Кейна и Олизе",
   "🤕 Кейн выбывает на месяцы: «Бавария» теряет капитана перед адским декабрем",
   "🏈 Брэди обменял «Бирмингем» на «Челси»: 7 колец Суперкубка и ноль голосов в совете",
@@ -961,14 +962,10 @@
   "🟢 «Цельтик» держит бан, а «Грин Бригад» — оправдательных приговоров: 4 фаната чисты, 250 — всё ещё нет",
   "🇫🇷 Лига-1 поставила рекорд по смене тренеров: Энрике — последний выживший",
   "🎯 BBC: Роналду и Анри — не стандартисты, Шобослай ломает тренд, Янг забил в 39",
-  "🤷‍♂️ «Бохум» победил уродливо, но эффективно"
+  "🤷‍♂️ «Бохум» победил уродливо, но эффективно",
+  "🤦 Киммич дернул за волосы — «Бавария» в 0:0 у «Гамбурга» и без Кейна"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-20T13:58:48.294691+00:00",
-   "title": "🧤 Куртуа продлил контракт с «Реалом» до 2028 года — и ему всего 34",
-   "body": "34-летний Тибо Куртуа, чей старый договор заканчивался этим летом, подписал новый до 2028 года: за девять сезонов в «белоснежных» он сыграл 348 матчей, завоевал 14 трофеев, включая две «Лиги чемпионов» и три чемпионата Испании, и в финале 2022-го отразил девять ударов «Ливерпуля», став MVP — в Мадриде до сих пор уверены, что лучшего вратаря на планете просто не существует 🧤"
-  },
   {
    "time": "2026-11-20T22:14:49.596185+00:00",
    "title": "⚽ Компани вернулся, а «Бавария» потеряла очки, Кейна и Олизе",
@@ -1163,8 +1160,13 @@
    "time": "2026-11-28T17:30:35.659486+00:00",
    "title": "🤷‍♂️ «Бохум» победил уродливо, но эффективно",
    "body": "В матче с «Дармштадтом» «Бохум» снова показал беззубую атаку и игру без всякой эстетики. Спасли хозяев только Тимо Хорн и Беркан Таз, которые в одиночку вытащили команду и принесли победу. Три очка в кармане, но баланс в игре всё ещё в поиске."
+  },
+  {
+   "time": "2026-11-28T21:16:58.900444+00:00",
+   "title": "🤦 Киммич дернул за волосы — «Бавария» в 0:0 у «Гамбурга» и без Кейна",
+   "body": "«Бавария» сыграла вничью 0:0 с «Гамбургом» и потеряла капитана Киммиха — арбитр выдал красную за дергание соперника за волосы перед перерывом. У «баварцев» вторая ничья подряд, они отстают от «Боруссии» на очко, а за неделю команда успела проиграть «Лиллю» в Лиге чемпионов и приехать на Север без пяти нападающих, включая Кейна. Статистика лишь усугубляет боль: с 2009 года «Бавария» не проигрывала "
   }
  ],
- "last_post": "2026-11-28T17:30:35.659502+00:00",
+ "last_post": "2026-11-28T21:16:58.900460+00:00",
  "limit_day": "2026-10-25"
 }
