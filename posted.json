@@ -462,7 +462,8 @@
   "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
   "https://www.espn.com/soccer/story/_/id/50625346/jude-bellingham-diving-real-madrid-alaves-defeat",
   "https://nos.nl/l/2641416",
-  "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/dragao-tem-se-engasgado-com-o-leao-so-uma-vitoria-impede-seca-semelhante-a-da-decada-de-70"
+  "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/dragao-tem-se-engasgado-com-o-leao-so-uma-vitoria-impede-seca-semelhante-a-da-decada-de-70",
+  "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -927,10 +928,10 @@
   "european football kimmich red card for hair pull in goalless draw caps bayern s bad week",
   "jude bellingham sent off for diving as real madrid slump to alavés defeat",
   "malaise manchester united houdt aan 0 4 thuisnederlaag tegen brentford",
-  "dragão tem se engasgado com o leão só uma vitória impede seca semelhante à da década de 70"
+  "dragão tem se engasgado com o leão só uma vitória impede seca semelhante à da década de 70",
+  "everton v liverpool premier league live"
  ],
  "recent": [
-  "⚽ «Рома» разнесла «Парму» 5:1: Малён забил четверку, Весли раздал четыре ассиста",
   "⚽ «Арсенал» вырвал 2:2 и ушёл на +6: Мадьюк спас Артету",
   "🤰 Мактоминей ждёт пополнение, забил и услышал зов «Милана» и «Реала»",
   "⏸️ Фернандес заморозил контракт: «Юнайтед» 19-й, 75 голов и отказ от денег",
@@ -969,14 +970,10 @@
   "🤦 Киммич дернул за волосы — «Бавария» в 0:0 у «Гамбурга» и без Кейна",
   "🟨 Беллингем улетел за «прыжок», а «Реал» — за очками у «Алавеса»",
   "😱 Почеттино в Олд Траффорд: 0:4, гул стадиона и шестое поражение за сезон",
-  "🐉 «Порту» не побеждает «Спортинг» на «Драгао» уже четыре матча подряд"
+  "🐉 «Порту» не побеждает «Спортинг» на «Драгао» уже четыре матча подряд",
+  "⚽ Вирц забил, Жакет спасает — Ливерпуль 1:0 на 24-й минуте"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-21T20:53:50.518610+00:00",
-   "title": "⚽ «Рома» разнесла «Парму» 5:1: Малён забил четверку, Весли раздал четыре ассиста",
-   "body": "Донни Малён устроил мастер-класс в Парме, забив четверку, а с лавки запасных вышедший Весли отдал аж четыре голевые передачи. Жёлто-красные получили мощный буст: Дыбала и Свилар вернулись после двухмесячного перерыва — вратарь даже переиграл мышечное судорогу с первой минуты. «Парма» без дисквалифицированного Ндиае и полузащитников на смену не нашла ответы на Малёна даже в полной команде — четвёрт"
-  },
   {
    "time": "2026-11-22T01:13:03.144962+00:00",
    "title": "⚽ «Арсенал» вырвал 2:2 и ушёл на +6: Мадьюк спас Артету",
@@ -1171,8 +1168,13 @@
    "time": "2026-11-29T08:40:40.212576+00:00",
    "title": "🐉 «Порту» не побеждает «Спортинг» на «Драгао» уже четыре матча подряд",
    "body": "«Сине-белые» не могут обыграть «Спортинг» дома с 2021 года — четыре встречи, ноль побед, и в воскресенье в 12-м туре Лиги на «Драгао» придётся ломать эту злополучную серию. «Львы» давно стали главным кошмаром драконов на их поле, и статистика только подтверждает: у «Порту» нет более неудобного соперника в своем зале. Болельщики ждут разрыва череды, иначе антирекорд станет историей."
+  },
+  {
+   "time": "2026-11-29T12:29:50.432779+00:00",
+   "title": "⚽ Вирц забил, Жакет спасает — Ливерпуль 1:0 на 24-й минуте",
+   "body": "Ливерпуль ведёт 1:0 на 24-й минуте: Вирц реализовал пас Шобослая после ужасного заголовка О'Брайена, а Эвертон пока ограничивается фрикиками и рывками Диблинга. Алиссон отразил опасный фрикик Гарнера, а Жакет заблокировал удар так, будто «МЮ» зря заплатили за Йоро — французский конвейер центральных защитников работает без сбоев."
   }
  ],
- "last_post": "2026-11-29T08:40:40.212594+00:00",
+ "last_post": "2026-11-29T12:29:50.432798+00:00",
  "limit_day": "2026-10-25"
 }
