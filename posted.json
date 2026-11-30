@@ -466,7 +466,8 @@
   "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
   "https://www.theguardian.com/football/2026/nov/29/everton-liverpool-premier-league-match-report",
   "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
-  "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report"
+  "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report",
+  "https://www.lequipe.fr/Football/Actualites/Plombee-par-l-expulsion-rapide-de-randal-kolo-muani-la-juventus-s-incline-largement-a-come-en-serie-a/1747342#at_medium=RSS_feeds"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -935,10 +936,10 @@
   "everton v liverpool premier league live",
   "everton battle back to draw with liverpool in frantic merseyside derby",
   "arsenal and man city play out controversy filled draw",
-  "mcpake s stunner helps hearts gain revenge on dismal weekend for celtic"
+  "mcpake s stunner helps hearts gain revenge on dismal weekend for celtic",
+  "plombée par l expulsion rapide de randal kolo muani la juventus s incline largement à côme en serie a"
  ],
  "recent": [
-  "🤯 Барса отыграла 0:2 и победила «Вильярреал» 3:2 — Ямаль промахнулся с пенальти",
   "🔴 Дебют Почеттино: 0:4, красная карточка и антирекорд 1926 года",
   "🤯 Интер вел 3:1, Аталанта вырвала 4:4 — хет-трик Эспозито сгорел дотла",
   "🏟 «Ле Ман» сенсационно выбил «Марсель» с «Вельдрома» — 3:2",
@@ -977,14 +978,10 @@
   "⚽ Вирц забил, Жакет спасает — Ливерпуль 1:0 на 24-й минуте",
   "⚽ 249-е дерби, 300-й гол и 11-я ничья: «Ливерпуль» снова споткнулся у «Эвертона»",
   "⚽ Арсенал и Сити обменялись ударами и очками: 2-2 с VAR-шоу",
-  "⚽ «Хартс» отомстил «Селтику» за 1:7 — 3:1 и скандал с фанатом"
+  "⚽ «Хартс» отомстил «Селтику» за 1:7 — 3:1 и скандал с фанатом",
+  "⚽ «Ювентус» проиграл «Комо» 0:3, играя вдесятером с пятой минуты"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-22T17:23:28.242750+00:00",
-   "title": "🤯 Барса отыграла 0:2 и победила «Вильярреал» 3:2 — Ямаль промахнулся с пенальти",
-   "body": "«Барселона» по привычке усложнила жизнь: к седьмой минуте каталонцы уже проигрывали 0:2 после голов канадцев Бучанана и Олувасейи, а Ямаль ещё и пенальти в штангу отправил. Но во втором тайме пики Флика включили турбо-режим: за 11 минут головой Мартина, ударом Лопеса и автоголом Наварро перевернули матч на 3:2. Это уже четвёртая победа подряд во всех турнирах после классико-поражения от «Реала» — "
-  },
   {
    "time": "2026-11-22T20:19:51.558009+00:00",
    "title": "🔴 Дебют Почеттино: 0:4, красная карточка и антирекорд 1926 года",
@@ -1179,8 +1176,13 @@
    "time": "2026-11-30T01:19:05.455055+00:00",
    "title": "⚽ «Хартс» отомстил «Селтику» за 1:7 — 3:1 и скандал с фанатом",
    "body": "«Хартс» переиграл «Селтик» 3:1, отомстив за октябрьский разгром и сбросив привидения прошлого финала: хозяева проигрывали, но забили три безответных. Гол Каборе (Эстония) и пас Керхоты (Серия С) подтвердили гениальность модели Джемстаун Эналитикс, а Брага с Макпейком — автором «сухого листа» из 22 метров — доигрували гостей. О'Нил в истерике жаловался на «неоспоримый пенальти» и расистский жест фа"
+  },
+  {
+   "time": "2026-11-30T02:56:43.962284+00:00",
+   "title": "⚽ «Ювентус» проиграл «Комо» 0:3, играя вдесятером с пятой минуты",
+   "body": "Коло Муани заработал быстрый красный за глупый жест, и «старая синьора» на седьмом месте просто рассыпалась, не создав ни одного опасного момента. «Комо» спокойно реализовало преимущество, набив три сухих гола и усугубив кризис туринцев. Мота, видимо, уже привыкает к роли спасателя, но даже он не может выигрывать в одиночку."
   }
  ],
- "last_post": "2026-11-30T01:19:05.455074+00:00",
+ "last_post": "2026-11-30T02:56:43.962299+00:00",
  "limit_day": "2026-10-25"
 }
