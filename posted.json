@@ -468,7 +468,8 @@
   "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report",
   "https://www.lequipe.fr/Football/Actualites/Plombee-par-l-expulsion-rapide-de-randal-kolo-muani-la-juventus-s-incline-largement-a-come-en-serie-a/1747342#at_medium=RSS_feeds",
-  "https://sporza.be/nl/2026/11/26/dirk-kuijt-is-nieuwe-coach-van-oh-leuven-nederlander-is-vervanger-van-timmy-simons~1795725346800/"
+  "https://sporza.be/nl/2026/11/26/dirk-kuijt-is-nieuwe-coach-van-oh-leuven-nederlander-is-vervanger-van-timmy-simons~1795725346800/",
+  "https://football-italia.net/milan-stars-rabiot-and-moreira-narrow-win/"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -939,10 +940,10 @@
   "arsenal and man city play out controversy filled draw",
   "mcpake s stunner helps hearts gain revenge on dismal weekend for celtic",
   "plombée par l expulsion rapide de randal kolo muani la juventus s incline largement à côme en serie a",
-  "dirk kuijt is nieuwe coach van oh leuven nederlander is vervanger van timmy simons"
+  "dirk kuijt is nieuwe coach van oh leuven nederlander is vervanger van timmy simons",
+  "milan stars rabiot and moreira react to narrow win at cagliari"
  ],
  "recent": [
-  "🤯 Интер вел 3:1, Аталанта вырвала 4:4 — хет-трик Эспозито сгорел дотла",
   "🏟 «Ле Ман» сенсационно выбил «Марсель» с «Вельдрома» — 3:2",
   "⚽ Макберни за 5 минут: «Халл» разгромил второе «Брайтон» вдесятером 2:0",
   "🤕 Ямаль пропускает выезд в Баку",
@@ -981,14 +982,10 @@
   "⚽ Арсенал и Сити обменялись ударами и очками: 2-2 с VAR-шоу",
   "⚽ «Хартс» отомстил «Селтику» за 1:7 — 3:1 и скандал с фанатом",
   "⚽ «Ювентус» проиграл «Комо» 0:3, играя вдесятером с пятой минуты",
-  "🇳🇱 Куйт вернулся в Бельгию: спасёт ли «ОХ Лёвен» тренер, сведший «Бирсхот» с элиты?"
+  "🇳🇱 Куйт вернулся в Бельгию: спасёт ли «ОХ Лёвен» тренер, сведший «Бирсхот» с элиты?",
+  "⚽ «Милан» вырвал победу на Сардинии: 1-0 и амбиции на скудетто"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-22T22:45:40.009552+00:00",
-   "title": "🤯 Интер вел 3:1, Аталанта вырвала 4:4 — хет-трик Эспозито сгорел дотла",
-   "body": "Пио Эспозито нарисовал дебютный хет-трик в Серии А и вывел «Интер» на 3:1, но «Аталанта» сошла с ума: дубль Де Кетелаере, гол Эльмаса и пенальти Кесси на 91-й минуте сделали из матча цирк с конями. Кальханоглу свалился прямо во время игры, Карнесекки не вышел в старт из-за колена, а на скамейке «нераццури» разогревались только что выздоровевшие Лаутаро, Джонс и Стоунс. Статистика беспросветная: Бе"
-  },
   {
    "time": "2026-11-23T01:37:39.498935+00:00",
    "title": "🏟 «Ле Ман» сенсационно выбил «Марсель» с «Вельдрома» — 3:2",
@@ -1183,8 +1180,13 @@
    "time": "2026-11-30T13:25:49.011123+00:00",
    "title": "🇳🇱 Куйт вернулся в Бельгию: спасёт ли «ОХ Лёвен» тренер, сведший «Бирсхот» с элиты?",
    "body": "Дёрк Куйт подписал с «ОХ Лёвен» контракт на полтора сезона, сменяя ушедшего в «Рейсинг Генк» Тимми Симонса. Последний раз в Бельгии нидерландец вывел «Бирсхот» в Про-лигу, а затем благополучно вылетел обратно — уникальный опыт для спасателя дна. Зато в «Фенербахче» Куйт как интернисто успел обыграть свой бывший «Ливерпуль», так что мотивацию у ребят поднимать точно умеет. Теперь его ждёт встреча с"
+  },
+  {
+   "time": "2026-12-01T05:44:42.330652+00:00",
+   "title": "⚽ «Милан» вырвал победу на Сардинии: 1-0 и амбиции на скудетто",
+   "body": "Рабио забил рано, признался в усталости от четвёртого матча подряд, но три очка в кармане — россонер уже четвёртый, от Лацио всего пять очков. Муса прямо заявил, что команда играет на чемпионство: «Буду лгать, если скажу иначе». Морейра чуть не забил гол сезона в соло, но Каприле спасся, а бельгиец лишь расхвалил партнёра: «Особый игрок, держит мяч, когда всё горит». Характер и умение выигрывать «"
   }
  ],
- "last_post": "2026-11-30T13:25:49.011136+00:00",
+ "last_post": "2026-12-01T05:44:42.330672+00:00",
  "limit_day": "2026-10-25"
 }
