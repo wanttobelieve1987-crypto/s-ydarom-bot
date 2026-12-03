@@ -469,7 +469,8 @@
   "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report",
   "https://www.lequipe.fr/Football/Actualites/Plombee-par-l-expulsion-rapide-de-randal-kolo-muani-la-juventus-s-incline-largement-a-come-en-serie-a/1747342#at_medium=RSS_feeds",
   "https://sporza.be/nl/2026/11/26/dirk-kuijt-is-nieuwe-coach-van-oh-leuven-nederlander-is-vervanger-van-timmy-simons~1795725346800/",
-  "https://football-italia.net/milan-stars-rabiot-and-moreira-narrow-win/"
+  "https://football-italia.net/milan-stars-rabiot-and-moreira-narrow-win/",
+  "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -941,10 +942,10 @@
   "mcpake s stunner helps hearts gain revenge on dismal weekend for celtic",
   "plombée par l expulsion rapide de randal kolo muani la juventus s incline largement à côme en serie a",
   "dirk kuijt is nieuwe coach van oh leuven nederlander is vervanger van timmy simons",
-  "milan stars rabiot and moreira react to narrow win at cagliari"
+  "milan stars rabiot and moreira react to narrow win at cagliari",
+  "bradley barcola s first league goal lifts liverpool to late win over sunderland"
  ],
  "recent": [
-  "🏟 «Ле Ман» сенсационно выбил «Марсель» с «Вельдрома» — 3:2",
   "⚽ Макберни за 5 минут: «Халл» разгромил второе «Брайтон» вдесятером 2:0",
   "🤕 Ямаль пропускает выезд в Баку",
   "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Женский Мундиаль-2035 в UK: первый турнир с 1966 года и 19 стадионов в заявке",
@@ -983,14 +984,10 @@
   "⚽ «Хартс» отомстил «Селтику» за 1:7 — 3:1 и скандал с фанатом",
   "⚽ «Ювентус» проиграл «Комо» 0:3, играя вдесятером с пятой минуты",
   "🇳🇱 Куйт вернулся в Бельгию: спасёт ли «ОХ Лёвен» тренер, сведший «Бирсхот» с элиты?",
-  "⚽ «Милан» вырвал победу на Сардинии: 1-0 и амбиции на скудетто"
+  "⚽ «Милан» вырвал победу на Сардинии: 1-0 и амбиции на скудетто",
+  "⚽ Баркола на 95-й: первый гол за £123 млн спас Ливерпуль от стыда"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-23T01:37:39.498935+00:00",
-   "title": "🏟 «Ле Ман» сенсационно выбил «Марсель» с «Вельдрома» — 3:2",
-   "body": "«Ле Ман» приехал на «Вельдром» и выбил «Марсель» из Кубка Франции со счётом 3:2, устраивая хозяевам ночной кошмар. Патрик Видейра не стал прятать эмоции: «Снимаю шляпу перед всеми 20 парнями» — так тренер отдал дань духу команды, оказавшемуся крепче репутации хозяев. Кубок Франции снова доказал: имена не выигрывают матчи, а сенсации любят подлодок."
-  },
   {
    "time": "2026-11-23T03:58:26.640026+00:00",
    "title": "⚽ Макберни за 5 минут: «Халл» разгромил второе «Брайтон» вдесятером 2:0",
@@ -1185,8 +1182,13 @@
    "time": "2026-12-01T05:44:42.330652+00:00",
    "title": "⚽ «Милан» вырвал победу на Сардинии: 1-0 и амбиции на скудетто",
    "body": "Рабио забил рано, признался в усталости от четвёртого матча подряд, но три очка в кармане — россонер уже четвёртый, от Лацио всего пять очков. Муса прямо заявил, что команда играет на чемпионство: «Буду лгать, если скажу иначе». Морейра чуть не забил гол сезона в соло, но Каприле спасся, а бельгиец лишь расхвалил партнёра: «Особый игрок, держит мяч, когда всё горит». Характер и умение выигрывать «"
+  },
+  {
+   "time": "2026-12-03T04:52:38.114139+00:00",
+   "title": "⚽ Баркола на 95-й: первый гол за £123 млн спас Ливерпуль от стыда",
+   "body": "Ливерпуль вырвал 2:1 у Сандерленда в добавленном времени — Баркола забил дебютный гол в АПЛ за 123 млн фунтов, хотя на 81-й минуте промахнулся с двух метров. Вирц открыл счёт спорным голом (уже 8-я голопричастность за 7 игр), Изидор сравнял, но скамья Ираолы переиграла Ле Бриса, лишённого четырёх травмированных лидеров. Сандерленд заслужил бы очко за вторую половину, но футбол жесток: проигрыш на "
   }
  ],
- "last_post": "2026-12-01T05:44:42.330672+00:00",
+ "last_post": "2026-12-03T04:52:38.114150+00:00",
  "limit_day": "2026-10-25"
 }
