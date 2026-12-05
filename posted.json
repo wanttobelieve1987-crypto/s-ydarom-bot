@@ -473,7 +473,8 @@
   "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report",
   "https://www.theguardian.com/football/2026/dec/03/pro-ref-manchester-city-penalty-claim-reviewed-gyokeres-var",
   "https://www.lequipe.fr/Football/Actualites/Apres-arda-guler-et-aurelien-tchouameni-le-real-madrid-prolonge-un-autre-cadre-federico-valverde-signe-jusqu-en-2031/1748422#at_medium=RSS_feeds",
-  "https://www.lequipe.fr/Football/Actualites/Malgre-l-expulsion-de-mayulu-le-psg-aligne-une-10e-victoire-d-affilee-en-ligue-1/1748557#at_medium=RSS_feeds"
+  "https://www.lequipe.fr/Football/Actualites/Malgre-l-expulsion-de-mayulu-le-psg-aligne-une-10e-victoire-d-affilee-en-ligue-1/1748557#at_medium=RSS_feeds",
+  "https://nos.nl/l/2642334"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -949,10 +950,10 @@
   "bradley barcola s first league goal lifts liverpool to late win over sunderland",
   "pro ref tells manchester city penalty claim at arsenal should have been reviewed",
   "après arda güler et aurélien tchouaméni le real madrid prolonge un autre cadre federico valverde signe jusqu en 2031",
-  "malgré l expulsion de mayulu le psg aligne face à toulouse une 10e victoire d affilée en ligue 1"
+  "malgré l expulsion de mayulu le psg aligne face à toulouse une 10e victoire d affilée en ligue 1",
+  "invaller malen mist penalty as roma lijdt eerste nederlaag"
  ],
  "recent": [
-  "⚽ Янельт оформил шедевр, «Брентфорд» разгромил «Эвертон» 3:0 вдесятерке",
   "🎯 Варела — 11 за 11: «Монца» разгромила «Фиорентину» и толкнула в зону вылета",
   "🇧🇪 Де Бройне возвращается на Этихад: Сити вспомнит, чего не хватает за £55 млн",
   "⚽ Миньоле: «Брюгге» играет без комплексов, а уход Лукаку — не эмоции",
@@ -991,14 +992,10 @@
   "⚽ Баркола на 95-й: первый гол за £123 млн спас Ливерпуль от стыда",
   "⚽ Pro Ref: «Ошиблись с Гекерешем, но не извинимся» — «Сити», «Форест» и «Сандерленд» в ярости",
   "⚪ «Реал» закрепил Вальверде до 2031-го: капитан подписал фактически пожизненный контракт",
-  "⚽ ПСЖ в меньшинстве непобедим: 10-я победа подряд"
+  "⚽ ПСЖ в меньшинстве непобедим: 10-я победа подряд",
+  "⚽ Первая «Ромы» и промах Малена: «Болонья» держит ноль"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-24T00:47:28.294766+00:00",
-   "title": "⚽ Янельт оформил шедевр, «Брентфорд» разгромил «Эвертон» 3:0 вдесятерке",
-   "body": "«Брентфорд» уверенно обыграл «Эвертон» 3:0, воспользовавшись удалением у «Тоффи», а Виталий Янельт забил гол, который по праву можно назвать шедевром матча. Гости вдесятерке практически не создали угроз, превращая встречу в лёгкую прогулку для лондонцев."
-  },
   {
    "time": "2026-11-24T03:28:54.122129+00:00",
    "title": "🎯 Варела — 11 за 11: «Монца» разгромила «Фиорентину» и толкнула в зону вылета",
@@ -1193,8 +1190,13 @@
    "time": "2026-12-04T23:52:51.374428+00:00",
    "title": "⚽ ПСЖ в меньшинстве непобедим: 10-я победа подряд",
    "body": "Сенни Маюлу улетел в душную за полчаса до конца, но «Тулуз» так и не придумал, как забить — 2:0 и десятая победа подряд в чемпионате. Парижане ушли на девять очков впереди, а соперникам остаётся только гадать, когда серия кончится. Луис Энрике, кажется, специально добавляет драмы, чтобы лига не скучала 😄"
+  },
+  {
+   "time": "2026-12-05T09:00:00.313121+00:00",
+   "title": "⚽ Первая «Ромы» и промах Малена: «Болонья» держит ноль",
+   "body": "«Рома» впервые в сезоне попробовала вкус поражения — 0:1 на поле «Болоньи», где единственный гол забил Томмазо Побега. На замену выбежал Дойнел Мален и сразу промахнулся с пенальти, а в добавленное время ещё и перевернутый удар не смог дооформить. «Волки» осаждали чужие ворота всю вторую половину и нагенерировали гору моментов, но мяч в сеть так и не полез — Лацио остаётся одиноким лидером. 😤"
   }
  ],
- "last_post": "2026-12-04T23:52:51.374447+00:00",
+ "last_post": "2026-12-05T09:00:00.313140+00:00",
  "limit_day": "2026-10-25"
 }
