@@ -475,7 +475,8 @@
   "https://www.lequipe.fr/Football/Actualites/Apres-arda-guler-et-aurelien-tchouameni-le-real-madrid-prolonge-un-autre-cadre-federico-valverde-signe-jusqu-en-2031/1748422#at_medium=RSS_feeds",
   "https://www.lequipe.fr/Football/Actualites/Malgre-l-expulsion-de-mayulu-le-psg-aligne-une-10e-victoire-d-affilee-en-ligue-1/1748557#at_medium=RSS_feeds",
   "https://nos.nl/l/2642334",
-  "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report"
+  "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
+  "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -953,10 +954,10 @@
   "après arda güler et aurélien tchouaméni le real madrid prolonge un autre cadre federico valverde signe jusqu en 2031",
   "malgré l expulsion de mayulu le psg aligne face à toulouse une 10e victoire d affilée en ligue 1",
   "invaller malen mist penalty as roma lijdt eerste nederlaag",
-  "chelsea make liverpool pay after barcola sees red in dominant victory"
+  "chelsea make liverpool pay after barcola sees red in dominant victory",
+  "manchester united beat coventry 3 1 after protest delay nottingham forest v brighton football live"
  ],
  "recent": [
-  "🇧🇪 Де Бройне возвращается на Этихад: Сити вспомнит, чего не хватает за £55 млн",
   "⚽ Миньоле: «Брюгге» играет без комплексов, а уход Лукаку — не эмоции",
   "⚽ «Галатасарай» ударил в конце, а «Вилла» — шестая без победы",
   "⚽ «Фейеноорд» проиграл «Порто» по автоголу и застрял на 32-м месте из 36",
@@ -995,14 +996,10 @@
   "⚪ «Реал» закрепил Вальверде до 2031-го: капитан подписал фактически пожизненный контракт",
   "⚽ ПСЖ в меньшинстве непобедим: 10-я победа подряд",
   "⚽ Первая «Ромы» и промах Малена: «Болонья» держит ноль",
-  "⚽ Алонсо разгромил родной «Ливерпуль» 0:3: Барколу улетел, «Челси» в трёх очках от вершины"
+  "⚽ Алонсо разгромил родной «Ливерпуль» 0:3: Барколу улетел, «Челси» в трёх очках от вершины",
+  "⚽ «МЮ» разгромил Ковентри после осады базы фанатами"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-24T10:53:22.763677+00:00",
-   "title": "🇧🇪 Де Бройне возвращается на Этихад: Сити вспомнит, чего не хватает за £55 млн",
-   "body": "Кевин Де Бройне вернётся на Этихад, чтобы напомнить Сити, как выглядел их золотой век — шесть титулов премьер-лиги и Лига чемпионов за £55 млн, потраченных десять лет назад. Пока Мареска ищет баланс, сажая на скамейку Энцо Фернандеса за £125 млн и собирая одно очко из 12 в чемпионате, бельгиец в Серии А уже не тот, но его отсутствие в центре поля бьёт сильнее любого трансфера. Сити срочно нужен кт"
-  },
   {
    "time": "2026-11-24T14:16:57.130392+00:00",
    "title": "⚽ Миньоле: «Брюгге» играет без комплексов, а уход Лукаку — не эмоции",
@@ -1197,8 +1194,13 @@
    "time": "2026-12-05T17:59:15.585371+00:00",
    "title": "⚽ Алонсо разгромил родной «Ливерпуль» 0:3: Барколу улетел, «Челси» в трёх очках от вершины",
    "body": "Хаби Алонсо подарил бывшему клубу худший первый тайм сезона и разгром 0:3, а в начале второго красно-белые лишились вингера Брадли Барколу — он улетел с двумя «жёлтыми». Кайседо, сдвинутый в полузащиту, открыл счёт головой с углового и полностью контролировал центр поля в паре с Лавиа, а с скамейки забили Эмега и 19-летний Эстевон, закрепивший победу. «Челси» сухая игра вернула интригу в гонку за "
+  },
+  {
+   "time": "2026-12-05T19:33:50.715220+00:00",
+   "title": "⚽ «МЮ» разгромил Ковентри после осады базы фанатами",
+   "body": "Игроки «МЮ» полтора часа не могли выехать с базы из-за протеста против Глейзеров и Ретклиффа, но к отложенному старту в Олд Траффорд все же приехали, к перерыву разнесли Ковентри 3:0 и в итоге поднялись на 18-ю строчку Премьер-лиги. Лэмпард признал: первая половина не прошла, Ковентри проснулся только после перерыва. Матэус Кунья, комментируя акции фанатов, признался: в Бразилии это рутина, но улы"
   }
  ],
- "last_post": "2026-12-05T17:59:15.585390+00:00",
+ "last_post": "2026-12-05T19:33:50.715236+00:00",
  "limit_day": "2026-10-25"
 }
