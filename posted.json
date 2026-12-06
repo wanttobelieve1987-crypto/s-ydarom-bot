@@ -476,7 +476,8 @@
   "https://www.lequipe.fr/Football/Actualites/Malgre-l-expulsion-de-mayulu-le-psg-aligne-une-10e-victoire-d-affilee-en-ligue-1/1748557#at_medium=RSS_feeds",
   "https://nos.nl/l/2642334",
   "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
-  "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live"
+  "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+  "https://nos.nl/l/2642489"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -955,10 +956,10 @@
   "malgré l expulsion de mayulu le psg aligne face à toulouse une 10e victoire d affilée en ligue 1",
   "invaller malen mist penalty as roma lijdt eerste nederlaag",
   "chelsea make liverpool pay after barcola sees red in dominant victory",
-  "manchester united beat coventry 3 1 after protest delay nottingham forest v brighton football live"
+  "manchester united beat coventry 3 1 after protest delay nottingham forest v brighton football live",
+  "barcelona wint ook van celta de vigo raphinha blijft maar scoren"
  ],
  "recent": [
-  "⚽ Миньоле: «Брюгге» играет без комплексов, а уход Лукаку — не эмоции",
   "⚽ «Галатасарай» ударил в конце, а «Вилла» — шестая без победы",
   "⚽ «Фейеноорд» проиграл «Порто» по автоголу и застрял на 32-м месте из 36",
   "⚽ Арсенал и Сити теряют очки, Реал разгромил ПСВ — обычный вторник ЛЧ",
@@ -997,14 +998,10 @@
   "⚽ ПСЖ в меньшинстве непобедим: 10-я победа подряд",
   "⚽ Первая «Ромы» и промах Малена: «Болонья» держит ноль",
   "⚽ Алонсо разгромил родной «Ливерпуль» 0:3: Барколу улетел, «Челси» в трёх очках от вершины",
-  "⚽ «МЮ» разгромил Ковентри после осады базы фанатами"
+  "⚽ «МЮ» разгромил Ковентри после осады базы фанатами",
+  "⚽ «Барса» разгромила «Сельту» — Раphinья в компании Месси и Роналду"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-24T14:16:57.130392+00:00",
-   "title": "⚽ Миньоле: «Брюгге» играет без комплексов, а уход Лукаку — не эмоции",
-   "body": "Симон Миньоле, бывший вратарь «Ливерпуля» и «Брюгге», ныне технический директор бельгийской федерации, уверен: 9 очков из 12 позволяют «Клуб Брюгге» выйти к матчу с «Ливерпулем» без лишнего уважения — тем более что клубы помнят общие финалы 70-х, а фанаты почти родственны по менталитету. В «Брюгге» сменили установку с «попробуем-поиграем» на жесткую цель — выход в плей-офф, и вера в свои силы сейч"
-  },
   {
    "time": "2026-11-24T21:07:38.968163+00:00",
    "title": "⚽ «Галатасарай» ударил в конце, а «Вилла» — шестая без победы",
@@ -1199,8 +1196,13 @@
    "time": "2026-12-05T19:33:50.715220+00:00",
    "title": "⚽ «МЮ» разгромил Ковентри после осады базы фанатами",
    "body": "Игроки «МЮ» полтора часа не могли выехать с базы из-за протеста против Глейзеров и Ретклиффа, но к отложенному старту в Олд Траффорд все же приехали, к перерыву разнесли Ковентри 3:0 и в итоге поднялись на 18-ю строчку Премьер-лиги. Лэмпард признал: первая половина не прошла, Ковентри проснулся только после перерыва. Матэус Кунья, комментируя акции фанатов, признался: в Бразилии это рутина, но улы"
+  },
+  {
+   "time": "2026-12-06T00:58:09.921765+00:00",
+   "title": "⚽ «Барса» разгромила «Сельту» — Раphinья в компании Месси и Роналду",
+   "body": "«Барселона» весело мчит к титулу: 4:1 «Сельте» и 15-я победа в 16-м туре, хотя вигояне сначала и пароли давали. Нуньес подарил мяч перед перерывом, Адеями не допрогнул, зато Гави вкатил с подбора, а через час Гордон сделал 2:0, уступив сцену Раphinье с его дублем. Бразилиец набрал 21 гол в Ла Лиге: в этом веке так быстро к двадцатки долетали только Месси и Роналду (дважды). 😎"
   }
  ],
- "last_post": "2026-12-05T19:33:50.715236+00:00",
+ "last_post": "2026-12-06T00:58:09.921780+00:00",
  "limit_day": "2026-10-25"
 }
