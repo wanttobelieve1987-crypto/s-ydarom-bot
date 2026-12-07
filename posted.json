@@ -480,7 +480,8 @@
   "https://nos.nl/l/2642489",
   "https://www.skysports.com/watch/video/13620614/goal-i-thiago-88-brentford-1-1-manchester-city",
   "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment",
-  "https://www.lequipe.fr/Football/Actualites/Onze-buts-trois-remontadas-et-un-vainqueur-le-betis-seville-arrache-la-victoire-face-a-l-atletico-de-madrid-au-terme-d-un-match-insense/1748982#at_medium=RSS_feeds"
+  "https://www.lequipe.fr/Football/Actualites/Onze-buts-trois-remontadas-et-un-vainqueur-le-betis-seville-arrache-la-victoire-face-a-l-atletico-de-madrid-au-terme-d-un-match-insense/1748982#at_medium=RSS_feeds",
+  "https://www.espn.com/soccer/story/_/id/50701853/premier-league-man-city-guilty-verdict-breaches"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -963,10 +964,10 @@
   "barcelona wint ook van celta de vigo raphinha blijft maar scoren",
   "late drama thiago gifted 88th minute tap in after guehi dias blunder to equalise",
   "al mubarak and soriano knew about manchester city sham contracts says full judgment",
-  "onze buts trois remontadas et un vainqueur le betis séville arrache la victoire face à l atlético de madrid au terme d un match insensé"
+  "onze buts trois remontadas et un vainqueur le betis séville arrache la victoire face à l atlético de madrid au terme d un match insensé",
+  "man city ceo sought to mislead premier league independent commission full report reveals"
  ],
  "recent": [
-  "🎢 «Рейнджерс» забил тройку за 11 минут и едва спас победу над «Абердином»",
   "⚖️ От героя Уэмбли до условного срока: падение Стерлинга",
   "⚽ Без Ямаля, но с дублем Гордона: «Барса» разгромила дебиютанта 4:1",
   "⚽ «Юнайтед» отдал победу «Спортингу»: Лемменс раздал подарки, Марчинак отобрал гол",
@@ -1005,14 +1006,10 @@
   "⚽ «Барса» разгромила «Сельту» — Раphinья в компании Месси и Роналду",
   "⚽ Тиаго уравнял счёт на 88-й минуте после косяка Гюэ и Диаса",
   "⚖️ «Сити» надуло доходы на £900 млн, а шех Мансур «ниче не видел» 🤷‍♂️",
-  "⚽ 11 голов и 3 камбэка: «Бетис» вырвал победу у «Атлетико» в безумии"
+  "⚽ 11 голов и 3 камбэка: «Бетис» вырвал победу у «Атлетико» в безумии",
+  "⚽ Сориано врал комиссии, Мансур «не знал» — 958 страниц о схеме Сити на £900 млн"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-25T10:26:53.612037+00:00",
-   "title": "🎢 «Рейнджерс» забил тройку за 11 минут и едва спас победу над «Абердином»",
-   "body": "«Рейнджерс» проигрывал к перерыву, но тройная замена перевернула матч: за 11 минут Надери, Гассама и Раскин забили трижды, хотя Клемен после игры критиковал команду за наивность и обратные передачи. «Абердин» сократил разрыв через юного Маршалла и давил до последней секунды, но 3:2 осталось в силе. Надери уже набрал 13 голевых вкладов за 13 матчей лиги и тянет клуб к первому титулу за шесть лет — "
-  },
   {
    "time": "2026-11-25T15:33:17.830311+00:00",
    "title": "⚖️ От героя Уэмбли до условного срока: падение Стерлинга",
@@ -1207,8 +1204,13 @@
    "time": "2026-12-07T01:09:39.096169+00:00",
    "title": "⚽ 11 голов и 3 камбэка: «Бетис» вырвал победу у «Атлетико» в безумии",
    "body": "На «Метаropolitано» «Атлетико» трижды уходил в отрыв и трижды пропускал ответные удары, но в добавленное время «Бетис» Пеellegrini забил одиннадцатый гол матча и унёс три очка. Симеоне остаётся только гадать, как его команда смогла пропустить столько за один вечер после стольких переворотов. Футбол порой перестаёт быть спортом и превращается в чистый сюрреализм — и слава богу за такие вечера."
+  },
+  {
+   "time": "2026-12-07T10:31:29.234005+00:00",
+   "title": "⚽ Сориано врал комиссии, Мансур «не знал» — 958 страниц о схеме Сити на £900 млн",
+   "body": "958-страничное решение комиссии признало, что Ферран Сориано намеренно вводил её в заблуждение по поводу схемы замаскированного финансирования на £900 млн, тогда как шейх Мансур, по версии панели, остался в неведении. Член совета Саймон Пирс «врал систематически», а председатель Хальдун аль-Мубарак не просто знал о схеме, но и санкционировал её. «Сити» уже подал апелляцию, слушания по которой прой"
   }
  ],
- "last_post": "2026-12-07T01:09:39.096187+00:00",
+ "last_post": "2026-12-07T10:31:29.234024+00:00",
  "limit_day": "2026-10-25"
 }
