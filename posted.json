@@ -485,7 +485,8 @@
   "https://www.scotsman.com/sport/football/international/scotland-land-plum-start-to-euro-2028-qualifying-as-uefa-reveal-fixture-list-9490044",
   "https://www.theguardian.com/football/2026/dec/07/fa-cup-third-round-draw-barrow-coventry-exeter-manchester-city-united-chelsea",
   "https://www.skysports.com/football/hibernian-vs-rangers/report/558432",
-  "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid"
+  "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
+  "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -973,10 +974,10 @@
   "scotland land plum start to euro 2028 qualifying as uefa reveal fixture list",
   "barrow and exeter get chance to slay premier league giants in fa cup third round draw",
   "penalties retakes red cards and var drama as rangers go top at hibs",
-  "declan rice commits long term future to arsenal by signing contract to 2031"
+  "declan rice commits long term future to arsenal by signing contract to 2031",
+  "one flaw for every champions league front runner why might they not win it all"
  ],
  "recent": [
-  "⚽ Лаутаро с лавки запасных принес «Интеру» три очка",
   "🔴 Киммих прибил руководство «Баварии» за давление на Мусиалу: клуб не выше человека, а в ЛЧ — 15-е место",
   "⚽ Осман разбудил «Брайтон»: 4:0 румынам и 10 очков из 12",
   "🍒 «Борнмут» в меньшинстве обыграл «Сельта» 2:1 — фанаты уже забронировали отели во Франкфурте",
@@ -1015,14 +1016,10 @@
   "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Шотландия может остаться без Хампдена на Евро-2028",
   "🏆 Кубок Англии: «Экстер» ждёт реванш за 1:10, Почеттино вернётся в «Челси» врагом",
   "⚽ «Рейнджерс» возглавили таблицу Шотландии через хаос, два пенальти и три проверки VAR",
-  "💰 Райс догнал Саку по деньгам и подписался до 2031: «Арсенал» закрепил лидера"
+  "💰 Райс догнал Саку по деньгам и подписался до 2031: «Арсенал» закрепил лидера",
+  "⚽ ПСЖ забил 20 за 4 матча, но атаки больше нет: у фаворитов ЛЧ свои боли"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-26T09:28:06.124346+00:00",
-   "title": "⚽ Лаутаро с лавки запасных принес «Интеру» три очка",
-   "body": "«Интер» обыграл «Штутгарт» 2:0 и укрепился в зоне плей-офф Лиги чемпионов: Лаутаро Мартинес вышел на замену и забил решающий гол, напомнив, зачем его называют лучшим сменщиком турнира. Миланский клуб сделал гигантский шаг к 1/8 финала."
-  },
   {
    "time": "2026-11-26T15:45:13.382403+00:00",
    "title": "🔴 Киммих прибил руководство «Баварии» за давление на Мусиалу: клуб не выше человека, а в ЛЧ — 15-е место",
@@ -1217,8 +1214,13 @@
    "time": "2026-12-08T12:23:05.543119+00:00",
    "title": "💰 Райс догнал Саку по деньгам и подписался до 2031: «Арсенал» закрепил лидера",
    "body": "Деклан Райс продлил контракт с «Арсеналом» до 2031 года и приравнял себя к Букайо Саке по зарплате — теперь оба получают по 300 тысяч фунтов в неделю. Переговоры шли с прошлого сезона, но стороны притормозили их на время Евро-2024, чтобы не отвлекать игрока, и договорились к концу сентября. За 105 миллионов, отданных «Уэст Хэму», лондонцы получили якорь середины поля: без Райса после сборных «пуше"
+  },
+  {
+   "time": "2026-12-08T14:20:28.353087+00:00",
+   "title": "⚽ ПСЖ забил 20 за 4 матча, но атаки больше нет: у фаворитов ЛЧ свои боли",
+   "body": "ПСЖ разнесли соперников 20 голами за первые четыре матча сезона, но разорванные крестообразные Кварацхелии и Дуэ, плюс уход Барколы в «Ливерпуль», лишили клуб трёх четверт чемпионской атаки. «Сити» набирает очки в темпе борца за выживание, хотя по xG играет за титул: за девять матчей 13 забитых при 14,8 xG и 14 пропущенных при 9,8 xG — разница в шесть голов чисто на удаче. Над клубом всё ещё висят"
   }
  ],
- "last_post": "2026-12-08T12:23:05.543138+00:00",
+ "last_post": "2026-12-08T14:20:28.353104+00:00",
  "limit_day": "2026-10-25"
 }
