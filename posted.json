@@ -483,7 +483,8 @@
   "https://www.lequipe.fr/Football/Actualites/Onze-buts-trois-remontadas-et-un-vainqueur-le-betis-seville-arrache-la-victoire-face-a-l-atletico-de-madrid-au-terme-d-un-match-insense/1748982#at_medium=RSS_feeds",
   "https://www.espn.com/soccer/story/_/id/50701853/premier-league-man-city-guilty-verdict-breaches",
   "https://www.scotsman.com/sport/football/international/scotland-land-plum-start-to-euro-2028-qualifying-as-uefa-reveal-fixture-list-9490044",
-  "https://www.theguardian.com/football/2026/dec/07/fa-cup-third-round-draw-barrow-coventry-exeter-manchester-city-united-chelsea"
+  "https://www.theguardian.com/football/2026/dec/07/fa-cup-third-round-draw-barrow-coventry-exeter-manchester-city-united-chelsea",
+  "https://www.skysports.com/football/hibernian-vs-rangers/report/558432"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -969,10 +970,10 @@
   "onze buts trois remontadas et un vainqueur le betis séville arrache la victoire face à l atlético de madrid au terme d un match insensé",
   "man city ceo sought to mislead premier league independent commission full report reveals",
   "scotland land plum start to euro 2028 qualifying as uefa reveal fixture list",
-  "barrow and exeter get chance to slay premier league giants in fa cup third round draw"
+  "barrow and exeter get chance to slay premier league giants in fa cup third round draw",
+  "penalties retakes red cards and var drama as rangers go top at hibs"
  ],
  "recent": [
-  "⚽ «Юнайтед» отдал победу «Спортингу»: Лемменс раздал подарки, Марчинак отобрал гол",
   "💸 «Бавария» заработала миллиард, но требует скидку на Мусиалу",
   "⚽ Лаутаро с лавки запасных принес «Интеру» три очка",
   "🔴 Киммих прибил руководство «Баварии» за давление на Мусиалу: клуб не выше человека, а в ЛЧ — 15-е место",
@@ -1011,14 +1012,10 @@
   "⚽ 11 голов и 3 камбэка: «Бетис» вырвал победу у «Атлетико» в безумии",
   "⚽ Сориано врал комиссии, Мансур «не знал» — 958 страниц о схеме Сити на £900 млн",
   "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Шотландия может остаться без Хампдена на Евро-2028",
-  "🏆 Кубок Англии: «Экстер» ждёт реванш за 1:10, Почеттино вернётся в «Челси» врагом"
+  "🏆 Кубок Англии: «Экстер» ждёт реванш за 1:10, Почеттино вернётся в «Челси» врагом",
+  "⚽ «Рейнджерс» возглавили таблицу Шотландии через хаос, два пенальти и три проверки VAR"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-26T00:59:42.284907+00:00",
-   "title": "⚽ «Юнайтед» отдал победу «Спортингу»: Лемменс раздал подарки, Марчинак отобрал гол",
-   "body": "«Юнайтед» вел 2:1 за 10 минут до финала с «Спортингом», но Лемменс уронил мяч под «велосипед» Суареса — 2:2, а Марчинак отменил автогол Кайке Перейры за фол Доргу на вратаре. Тилеманс получил вторую «желтую» за несуществующий фол (уже пятая красная у команды за шесть недель), и тот же судья"
-  },
   {
    "time": "2026-11-26T03:46:20.473260+00:00",
    "title": "💸 «Бавария» заработала миллиард, но требует скидку на Мусиалу",
@@ -1213,8 +1210,13 @@
    "time": "2026-12-08T00:47:22.312257+00:00",
    "title": "🏆 Кубок Англии: «Экстер» ждёт реванш за 1:10, Почеттино вернётся в «Челси» врагом",
    "body": "Жребий 1/32 финала подарил «Экстеру» шанс отомстить «Манчестер Сити» за 1:10 прошлого января: «горожане» приедут в Девон, а «Барроу» остался последним нелигойцем в турнире. Главная интрига — «Челси» против «Манчестер Юнайтед» на «Стэмфорд Бридже», куда Маурисио Почеттино вернётся впервые уже в роли соперника. «Арсенал» и «Тоттенхэм» ушли в выезд к лиговым «Брэдфорду» и «Мэнсфилду», плюс нас ждут ч"
+  },
+  {
+   "time": "2026-12-08T02:58:44.387588+00:00",
+   "title": "⚽ «Рейнджерс» возглавили таблицу Шотландии через хаос, два пенальти и три проверки VAR",
+   "body": "На «Истер-Роуд» «Рейнджерс» обыграли «Хиберниан» 2:1 в матче, где VAR стал главным героем: Райан Надери реализовал два пенальти, а второй забил только с повтора — видеоповтор зафиксировал уход вратаря Рафаэля Саллингера за линию. Саллингер сначала получил красную за перепалку с Джеймсом Пенрайсом, потом жёлтую после ещё одной проверки VAR, а Пенрайс сам улетел за второе предупреждение через пару м"
   }
  ],
- "last_post": "2026-12-08T00:47:22.312275+00:00",
+ "last_post": "2026-12-08T02:58:44.387608+00:00",
  "limit_day": "2026-10-25"
 }
