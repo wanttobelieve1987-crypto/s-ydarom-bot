@@ -488,7 +488,8 @@
   "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
   "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern",
   "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
-  "https://www.theguardian.com/football/2026/dec/08/champions-league-bayern-munich-stunned-in-eight-goal-slavia-prague-thriller"
+  "https://www.theguardian.com/football/2026/dec/08/champions-league-bayern-munich-stunned-in-eight-goal-slavia-prague-thriller",
+  "https://www.theguardian.com/football/2026/dec/09/christian-eriksen-announces-retirement-from-football"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -979,10 +980,10 @@
   "declan rice commits long term future to arsenal by signing contract to 2031",
   "one flaw for every champions league front runner why might they not win it all",
   "raphinha sinks manchester city after haaland makes impression at barcelona",
-  "champions league bayern munich stunned in eight goal slavia prague thriller"
+  "champions league bayern munich stunned in eight goal slavia prague thriller",
+  "christian eriksen announces retirement from football now is the right time to stop"
  ],
  "recent": [
-  "🍒 «Борнмут» в меньшинстве обыграл «Сельта» 2:1 — фанаты уже забронировали отели во Франкфурте",
   "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Дуран спас «Сельтик» в 85-й: 2:1 и 15-й гол сезона",
   "🔥 На «Вельдроме» ультрасы ОМ и «Левски» разнеслись в драке до матча Лиги Европы",
   "⚽ «Юнайтед» продлил Фернандеса до 2028 года: саудовцы предлагали состояние",
@@ -1021,14 +1022,10 @@
   "💰 Райс догнал Саку по деньгам и подписался до 2031: «Арсенал» закрепил лидера",
   "⚽ ПСЖ забил 20 за 4 матча, но атаки больше нет: у фаворитов ЛЧ свои боли",
   "⚽ Рафинья взломал «Сити»: 63-й гол Халанда не спас «граждан»",
-  "💥 «Бавария» без звезд пала 3:5 от «Славии»: конец серии с 2013 года и топ-8 под угрозой"
+  "💥 «Бавария» без звезд пала 3:5 от «Славии»: конец серии с 2013 года и топ-8 под угрозой",
+  "⚡ Эриксен уходит по-своему: 34 года, шок ИКД и ни слова о запрете врачей"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-27T01:11:54.561246+00:00",
-   "title": "🍒 «Борнмут» в меньшинстве обыграл «Сельта» 2:1 — фанаты уже забронировали отели во Франкфурте",
-   "body": "«Вишня» перевернула матч после красной карточки Бафоде Дьяките, поставила клубный рекорд — десять побед подряд, и стала всего третьей командой в истории (после «Нюрнберга» 1961/62 и «Арарата» 1972/73), открывшей еврокубковый сезон пятью победами. Марко Розе, пришедший на смену ушедшему в «Ливерпуль» Андони Ираоле, не гасит эйфорию: «всегда можно мечтать», а Глен Ходдл назвал игру «Борнмута» в мень"
-  },
   {
    "time": "2026-11-27T03:38:20.328403+00:00",
    "title": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Дуран спас «Сельтик» в 85-й: 2:1 и 15-й гол сезона",
@@ -1223,8 +1220,13 @@
    "time": "2026-12-09T01:18:30.575573+00:00",
    "title": "💥 «Бавария» без звезд пала 3:5 от «Славии»: конец серии с 2013 года и топ-8 под угрозой",
    "body": "«Бавария» без Кейна, Мусиалы и Гнабри вела со старта (гол Ито), но пережила кошмар: 3:5 и конец 40-матчевой домашней непобежденки с 2013 года. «Славия» оторвала 19-летнюю черту неудач в ЛЧ и антирекорд в 24 игры без побед. Компани признал «удар по голове», а мунхенцы отстали от топ-8 на три очка за два тура до финиша."
+  },
+  {
+   "time": "2026-12-09T13:35:51.295294+00:00",
+   "title": "⚡ Эриксен уходит по-своему: 34 года, шок ИКД и ни слова о запрете врачей",
+   "body": "Кристиан Эриксен в 34 года повесил ботинки на гвоздь, завершив путь от «Аякса» и «Тоттенхэма» через «Интер», «Брентфорд» и «Манчестер Юнайтед» до «Вольфсбурга» с 151 матчем за сборную Дании. Решающим аргументом стало повторное обрушение в июне под Оденсе, когда имплантированный дефибриллятор выдал разряд, — при этом врачи не запрещали ему играть. «Футбол была всей моей идентичностью», — признался "
   }
  ],
- "last_post": "2026-12-09T01:18:30.575590+00:00",
+ "last_post": "2026-12-09T13:35:51.295310+00:00",
  "limit_day": "2026-10-25"
 }
