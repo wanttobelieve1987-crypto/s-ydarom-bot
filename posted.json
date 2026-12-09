@@ -487,7 +487,8 @@
   "https://www.skysports.com/football/hibernian-vs-rangers/report/558432",
   "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
   "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern",
-  "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report"
+  "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
+  "https://www.theguardian.com/football/2026/dec/08/champions-league-bayern-munich-stunned-in-eight-goal-slavia-prague-thriller"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -977,10 +978,10 @@
   "penalties retakes red cards and var drama as rangers go top at hibs",
   "declan rice commits long term future to arsenal by signing contract to 2031",
   "one flaw for every champions league front runner why might they not win it all",
-  "raphinha sinks manchester city after haaland makes impression at barcelona"
+  "raphinha sinks manchester city after haaland makes impression at barcelona",
+  "champions league bayern munich stunned in eight goal slavia prague thriller"
  ],
  "recent": [
-  "⚽ Осман разбудил «Брайтон»: 4:0 румынам и 10 очков из 12",
   "🍒 «Борнмут» в меньшинстве обыграл «Сельта» 2:1 — фанаты уже забронировали отели во Франкфурте",
   "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Дуран спас «Сельтик» в 85-й: 2:1 и 15-й гол сезона",
   "🔥 На «Вельдроме» ультрасы ОМ и «Левски» разнеслись в драке до матча Лиги Европы",
@@ -1019,14 +1020,10 @@
   "⚽ «Рейнджерс» возглавили таблицу Шотландии через хаос, два пенальти и три проверки VAR",
   "💰 Райс догнал Саку по деньгам и подписался до 2031: «Арсенал» закрепил лидера",
   "⚽ ПСЖ забил 20 за 4 матча, но атаки больше нет: у фаворитов ЛЧ свои боли",
-  "⚽ Рафинья взломал «Сити»: 63-й гол Халанда не спас «граждан»"
+  "⚽ Рафинья взломал «Сити»: 63-й гол Халанда не спас «граждан»",
+  "💥 «Бавария» без звезд пала 3:5 от «Славии»: конец серии с 2013 года и топ-8 под угрозой"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-26T20:13:01.416649+00:00",
-   "title": "⚽ Осман разбудил «Брайтон»: 4:0 румынам и 10 очков из 12",
-   "body": "После провала в Халле «Брайтон» на морозном «Эймексе» разгромил румынских чемпионов «Крайову» 4:0 — Осман отметился первым дублём за клуб, Де Кайпер забил пятый гол сезона, а «чайки» набрали 10 из 12 очков в конференции. Румыны остались в меньшинстве с 39-й минуты после удаления Скречу за грубость на О'Райли, и их надежды таяли быстрее льда на трибунах. Разговоры о «Брайтоне» как о неожиданном пре"
-  },
   {
    "time": "2026-11-27T01:11:54.561246+00:00",
    "title": "🍒 «Борнмут» в меньшинстве обыграл «Сельта» 2:1 — фанаты уже забронировали отели во Франкфурте",
@@ -1221,8 +1218,13 @@
    "time": "2026-12-09T00:19:59.848109+00:00",
    "title": "⚽ Рафинья взломал «Сити»: 63-й гол Халанда не спас «граждан»",
    "body": "«Барселона» обыграла «Манчестер Сити» 2:1 на «Камп Ноу»: Эрлинг Халанд забил 63-й гол за 63-й матч в ЛЧ, но Рафинья ответил 26-м мячом сезона — и декабрь только начался. Фермин Лопес открыл счёт после комбинации Адеьеми, Рафиньи и Гордона, Мареска трижды менял состав на 66-й минуте (Черки, Льюис, Семеньо) и выжал ничью головой норвежца, но через пять минут бразилец вернул преимущество хозяевам. «С"
+  },
+  {
+   "time": "2026-12-09T01:18:30.575573+00:00",
+   "title": "💥 «Бавария» без звезд пала 3:5 от «Славии»: конец серии с 2013 года и топ-8 под угрозой",
+   "body": "«Бавария» без Кейна, Мусиалы и Гнабри вела со старта (гол Ито), но пережила кошмар: 3:5 и конец 40-матчевой домашней непобежденки с 2013 года. «Славия» оторвала 19-летнюю черту неудач в ЛЧ и антирекорд в 24 игры без побед. Компани признал «удар по голове», а мунхенцы отстали от топ-8 на три очка за два тура до финиша."
   }
  ],
- "last_post": "2026-12-09T00:19:59.848128+00:00",
+ "last_post": "2026-12-09T01:18:30.575590+00:00",
  "limit_day": "2026-10-25"
 }
