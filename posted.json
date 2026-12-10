@@ -492,7 +492,8 @@
   "https://www.theguardian.com/football/2026/dec/09/christian-eriksen-announces-retirement-from-football",
   "https://www.lequipe.fr/Football/Actualites/La-legende-des-spurs-et-du-danemark-christian-eriksen-annonce-sa-retraite-a-34-ans/1749545#at_medium=RSS_feeds",
   "https://www.lequipe.fr/Football/Actualites/Porte-par-un-grand-kylian-mbappe-le-real-madrid-s-impose-avec-autorite-chez-arsenal-et-reprend-la-tete-du-classement/1749730#at_medium=RSS_feeds",
-  "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
+  "https://www.record.pt/internacional/competicoes-de-clubes/liga-europa/detalhe/benfica-ofi-creta-em-direto"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -987,10 +988,10 @@
   "christian eriksen announces retirement from football now is the right time to stop",
   "la légende des spurs et du danemark christian eriksen annonce sa retraite à 34 ans",
   "porté par un grand kylian mbappé le real madrid s impose avec autorité sur la pelouse d arsenal et se qualifie pour les 8es de finale de la ligue des champions",
-  "liverpool stunned as porto fight back to win at anfield"
+  "liverpool stunned as porto fight back to win at anfield",
+  "benfica ofi creta 3 0 2 ª parte"
  ],
  "recent": [
-  "⚽ Пас откажется от возвращения в «Реал» ради «МЮ», а «Челси» с «Сперз» разберутся за Кумбеди",
   "🌲 «Лес» вырубил «Челси» 3:1: Фофана стал изгоем, Алонсо — 4-е поражение из 5",
   "🟢 «Цельтик» держит бан, а «Грин Бригад» — оправдательных приговоров: 4 фаната чисты, 250 — всё ещё нет",
   "🇫🇷 Лига-1 поставила рекорд по смене тренеров: Энрике — последний выживший",
@@ -1029,14 +1030,10 @@
   "⚡ Эриксен уходит по-своему: 34 года, шок ИКД и ни слова о запрете врачей",
   "💔 Конец эпохи Эриксена: легенда уходит красиво",
   "⚽ Мбаппé забил дубль, «Реал» разгромил «Арсенал» 4:2 и в 1/8 финала ЛЧ",
-  "⚽ «Ливерпуль» провалился дома от «Порто» — 1:2 в финале матча"
+  "⚽ «Ливерпуль» провалился дома от «Порто» — 1:2 в финале матча",
+  "⚽ «Бенфика» ведёт 3:0 над «ОФИ» во втором тайме"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-27T20:16:51.614824+00:00",
-   "title": "⚽ Пас откажется от возвращения в «Реал» ради «МЮ», а «Челси» с «Сперз» разберутся за Кумбеди",
-   "body": "Аргентинец Нико Пас (22) не хочет возвращаться в «Реал» за биэквот в 80 млн евро и мечтает сменить Бруно Фернандеса в «МЮ», пишет The Athletic. Параллельно 42-летний Тьяго Сильва продлевает контракт с «Флуминенсе» до 2027 года, доказывая, что возраст — просто цифра. «Челси» и «Тоттенхэм» устраивают аукцион за вольфсбургского латérale Сайля Кумбеди (21), а «Боруссия» ставит за 19-летнего Гаду ценни"
-  },
   {
    "time": "2026-11-27T23:24:09.678810+00:00",
    "title": "🌲 «Лес» вырубил «Челси» 3:1: Фофана стал изгоем, Алонсо — 4-е поражение из 5",
@@ -1231,8 +1228,13 @@
    "time": "2026-12-10T06:48:56.273059+00:00",
    "title": "⚽ «Ливерпуль» провалился дома от «Порто» — 1:2 в финале матча",
    "body": "Красные вели со счётом 1:0, но португальцы забили дважды в конце встречи и унесли три очка с «Энфилда». В Лиге чемпионов даже дома расслабляться нельзя — «Порто» доказал это наглядно. Клопп вряд ли ожидал такой развязку после уверенного старта."
+  },
+  {
+   "time": "2026-12-10T21:19:39.818017+00:00",
+   "title": "⚽ «Бенфика» ведёт 3:0 над «ОФИ» во втором тайме",
+   "body": "Лисабонцы уверенно контролируют матч 6-го тура против кретского «ОФИ» — счёт 3:0 уже во втором тайме. «Орлы» не дают грекам ни шанса, а фанаты ждут, не раздует ли «Бенфика» счёт до разгромных размеров. 🦅"
   }
  ],
- "last_post": "2026-12-10T06:48:56.273079+00:00",
+ "last_post": "2026-12-10T21:19:39.818030+00:00",
  "limit_day": "2026-10-25"
 }
