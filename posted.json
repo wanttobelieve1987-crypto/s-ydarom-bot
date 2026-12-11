@@ -495,7 +495,8 @@
   "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
   "https://www.record.pt/internacional/competicoes-de-clubes/liga-europa/detalhe/benfica-ofi-creta-em-direto",
   "https://www.espn.com/soccer/story/_/id/50735630/usa-ricardo-pepi-psv-eindhoven-atletico-madrid-champions-league",
-  "https://www.dailyrecord.co.uk/sport/football/football-news/philippe-clement-number-two-reveals-37966938"
+  "https://www.dailyrecord.co.uk/sport/football/football-news/philippe-clement-number-two-reveals-37966938",
+  "https://sporza.be/nl/2026/12/11/9-engelse-ploegen-0-overwinningen-magere-europese-oogst-kan-weleens-gevolgen-hebben-voor-premier-league~1796991089415/"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -993,10 +994,10 @@
   "liverpool stunned as porto fight back to win at anfield",
   "benfica ofi creta 3 0 2 ª parte",
   "usmnt s pepi scores milestone goal to rescue point for psv against atlético",
-  "philippe clement number two reveals heart breaking reaction to norwich city manager s cancer diagnosis"
+  "philippe clement number two reveals heart breaking reaction to norwich city manager s cancer diagnosis",
+  "9 engelse ploegen 0 overwinningen magere europese oogst kan weleens gevolgen hebben voor premier league"
  ],
  "recent": [
-  "🇫🇷 Лига-1 поставила рекорд по смене тренеров: Энрике — последний выживший",
   "🎯 BBC: Роналду и Анри — не стандартисты, Шобослай ломает тренд, Янг забил в 39",
   "🤷‍♂️ «Бохум» победил уродливо, но эффективно",
   "🤦 Киммич дернул за волосы — «Бавария» в 0:0 у «Гамбурга» и без Кейна",
@@ -1035,14 +1036,10 @@
   "⚽ «Ливерпуль» провалился дома от «Порто» — 1:2 в финале матча",
   "⚽ «Бенфика» ведёт 3:0 над «ОФИ» во втором тайме",
   "⚽ Пепи вступил в историю «ПСВ» юбилейным голом: 50-й забитый через Облака в 85-й минуте спас ничью с «Атлетико» (1:1)",
-  "😔 Помощник Клемента плакал за рулём: диагноз друга и безумный график Норвича"
+  "😔 Помощник Клемента плакал за рулём: диагноз друга и безумный график Норвича",
+  "⚽ Англия поставила антирекорд: 9 команд — 0 побед в Европе"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-28T08:54:50.194678+00:00",
-   "title": "🇫🇷 Лига-1 поставила рекорд по смене тренеров: Энрике — последний выживший",
-   "body": "Франк Эз уволен из «Ренна» — уже четвёртый тренер за месяц после Дигара, Каюзака и Оливейры. Луис Энрике остался единственным «долгожителем» прошлого сезона: работает в ПСЖ с 2023 года, пока лига-1 меняет наставников чаще носков. Паулу Фонсека вовремя учуял неладное и сбежал в «Спортинг», оставив «Лион» на растерзание судьбы. Эз вернул бретонцев в еврокубки и неплохо стартовал, но у французских пр"
-  },
   {
    "time": "2026-11-28T12:15:55.331793+00:00",
    "title": "🎯 BBC: Роналду и Анри — не стандартисты, Шобослай ломает тренд, Янг забил в 39",
@@ -1237,8 +1234,13 @@
    "time": "2026-12-11T11:09:13.505912+00:00",
    "title": "😔 Помощник Клемента плакал за рулём: диагноз друга и безумный график Норвича",
    "body": "Ассистент «Норвича» Стефан ван дер Хейден признался: после видеозвонка с Филлипом Клементом, у которого обнаружили рак поджелудочной железы, он не мог остановить слёзы по дороге на утреннюю тренировку. Ещё недавно бельгиец чувствовал себя отлично, а теперь уже готовится к химиотерапии — контраст шокировал весь тренерский штаб. «Канарейки» (14-е место в Чемпионшипе) ждут пять матчей за 20 дней до Н"
+  },
+  {
+   "time": "2026-12-11T16:21:03.490144+00:00",
+   "title": "⚽ Англия поставила антирекорд: 9 команд — 0 побед в Европе",
+   "body": "Впервые в истории страна с девятью представителями закрыла европейский тур без единой победы: пять поражений и четыре ничьи, побив антирекорд Испании, Румынии и Португалии с их семью клубами. Англия всё ещё возглавляет коэффициентный рейтинг УЕФА, но преимущество тает — Германия, Испания и Италия уже дышат в спину, а второе дополнительное место в Лиге чемпионов следующего сезона пока достаётся Пор"
   }
  ],
- "last_post": "2026-12-11T11:09:13.505931+00:00",
+ "last_post": "2026-12-11T16:21:03.490164+00:00",
  "limit_day": "2026-10-25"
 }
