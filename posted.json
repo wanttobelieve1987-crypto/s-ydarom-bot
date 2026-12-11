@@ -494,7 +494,8 @@
   "https://www.lequipe.fr/Football/Actualites/Porte-par-un-grand-kylian-mbappe-le-real-madrid-s-impose-avec-autorite-chez-arsenal-et-reprend-la-tete-du-classement/1749730#at_medium=RSS_feeds",
   "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
   "https://www.record.pt/internacional/competicoes-de-clubes/liga-europa/detalhe/benfica-ofi-creta-em-direto",
-  "https://www.espn.com/soccer/story/_/id/50735630/usa-ricardo-pepi-psv-eindhoven-atletico-madrid-champions-league"
+  "https://www.espn.com/soccer/story/_/id/50735630/usa-ricardo-pepi-psv-eindhoven-atletico-madrid-champions-league",
+  "https://www.dailyrecord.co.uk/sport/football/football-news/philippe-clement-number-two-reveals-37966938"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -991,10 +992,10 @@
   "porté par un grand kylian mbappé le real madrid s impose avec autorité sur la pelouse d arsenal et se qualifie pour les 8es de finale de la ligue des champions",
   "liverpool stunned as porto fight back to win at anfield",
   "benfica ofi creta 3 0 2 ª parte",
-  "usmnt s pepi scores milestone goal to rescue point for psv against atlético"
+  "usmnt s pepi scores milestone goal to rescue point for psv against atlético",
+  "philippe clement number two reveals heart breaking reaction to norwich city manager s cancer diagnosis"
  ],
  "recent": [
-  "🟢 «Цельтик» держит бан, а «Грин Бригад» — оправдательных приговоров: 4 фаната чисты, 250 — всё ещё нет",
   "🇫🇷 Лига-1 поставила рекорд по смене тренеров: Энрике — последний выживший",
   "🎯 BBC: Роналду и Анри — не стандартисты, Шобослай ломает тренд, Янг забил в 39",
   "🤷‍♂️ «Бохум» победил уродливо, но эффективно",
@@ -1033,14 +1034,10 @@
   "⚽ Мбаппé забил дубль, «Реал» разгромил «Арсенал» 4:2 и в 1/8 финала ЛЧ",
   "⚽ «Ливерпуль» провалился дома от «Порто» — 1:2 в финале матча",
   "⚽ «Бенфика» ведёт 3:0 над «ОФИ» во втором тайме",
-  "⚽ Пепи вступил в историю «ПСВ» юбилейным голом: 50-й забитый через Облака в 85-й минуте спас ничью с «Атлетико» (1:1)"
+  "⚽ Пепи вступил в историю «ПСВ» юбилейным голом: 50-й забитый через Облака в 85-й минуте спас ничью с «Атлетико» (1:1)",
+  "😔 Помощник Клемента плакал за рулём: диагноз друга и безумный график Норвича"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-28T03:31:05.477888+00:00",
-   "title": "🟢 «Цельтик» держит бан, а «Грин Бригад» — оправдательных приговоров: 4 фаната чисты, 250 — всё ещё нет",
-   "body": "«Цельтик» настаивает, что полугодовой бан для 250 ультрас за драку со стюардами и полицией у Фолкирка был справедлив, хотя четверо из них уже официально оправдались — прокурор и шериф приняли признание невиновности ещё до суда. «Бригада» требует извинений за «мстительные» обвинения и описывает утренние рейды со сломанными дверями, изъятыми телефонами и уязвимого человека, оставленного на холоде бе"
-  },
   {
    "time": "2026-11-28T08:54:50.194678+00:00",
    "title": "🇫🇷 Лига-1 поставила рекорд по смене тренеров: Энрике — последний выживший",
@@ -1235,8 +1232,13 @@
    "time": "2026-12-11T00:00:47.897463+00:00",
    "title": "⚽ Пепи вступил в историю «ПСВ» юбилейным голом: 50-й забитый через Облака в 85-й минуте спас ничью с «Атлетико» (1:1)",
    "body": "Ровно половина мячей американец забивает после 75-й минуты, а этот чип после передачи Деста и отбивки Ламмерса стал первым с октября — Босц специально держал его на поле все 90 минут ради уверенности, и расчёт сработал. «Атлетико» вело со 20-й минуты после удара Гримальдо, но всё равно застряло на 19-й строчке с двумя победами, а «ПСВ» на 31-м месте теперь обязан взять максимум в последних двух ту"
+  },
+  {
+   "time": "2026-12-11T11:09:13.505912+00:00",
+   "title": "😔 Помощник Клемента плакал за рулём: диагноз друга и безумный график Норвича",
+   "body": "Ассистент «Норвича» Стефан ван дер Хейден признался: после видеозвонка с Филлипом Клементом, у которого обнаружили рак поджелудочной железы, он не мог остановить слёзы по дороге на утреннюю тренировку. Ещё недавно бельгиец чувствовал себя отлично, а теперь уже готовится к химиотерапии — контраст шокировал весь тренерский штаб. «Канарейки» (14-е место в Чемпионшипе) ждут пять матчей за 20 дней до Н"
   }
  ],
- "last_post": "2026-12-11T00:00:47.897478+00:00",
+ "last_post": "2026-12-11T11:09:13.505931+00:00",
  "limit_day": "2026-10-25"
 }
