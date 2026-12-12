@@ -498,7 +498,8 @@
   "https://www.dailyrecord.co.uk/sport/football/football-news/philippe-clement-number-two-reveals-37966938",
   "https://sporza.be/nl/2026/12/11/9-engelse-ploegen-0-overwinningen-magere-europese-oogst-kan-weleens-gevolgen-hebben-voor-premier-league~1796991089415/",
   "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po?at_medium=RSS&at_campaign=rss",
-  "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show"
+  "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
+  "https://www.theguardian.com/football/2026/dec/12/manchester-city-chelsea-premier-league-match-report"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -999,10 +1000,10 @@
   "philippe clement number two reveals heart breaking reaction to norwich city manager s cancer diagnosis",
   "9 engelse ploegen 0 overwinningen magere europese oogst kan weleens gevolgen hebben voor premier league",
   "former france and spurs keeper lloris retires at 39",
-  "andy burnham had 54 meetings with manchester city officials records show"
+  "andy burnham had 54 meetings with manchester city officials records show",
+  "rogers and palmer earn chelsea chaotic draw at manchester city amid var drama"
  ],
  "recent": [
-  "🤦 Киммич дернул за волосы — «Бавария» в 0:0 у «Гамбурга» и без Кейна",
   "🟨 Беллингем улетел за «прыжок», а «Реал» — за очками у «Алавеса»",
   "😱 Почеттино в Олд Траффорд: 0:4, гул стадиона и шестое поражение за сезон",
   "🐉 «Порту» не побеждает «Спортинг» на «Драгао» уже четыре матча подряд",
@@ -1041,14 +1042,10 @@
   "😔 Помощник Клемента плакал за рулём: диагноз друга и безумный график Норвича",
   "⚽ Англия поставила антирекорд: 9 команд — 0 побед в Европе",
   "🧤 Ллорис ушёл на пенсию: капитан чемпионов мира 2018 года повесил перчатки на гвоздь в 39 лет",
-  "🕵️‍♂️ 54 встречи за 9 лет: что обсуждал мэр Манчестера с хозяевами Сити?"
+  "🕵️‍♂️ 54 встречи за 9 лет: что обсуждал мэр Манчестера с хозяевами Сити?",
+  "⚽ «Сити» — «Челси» 3:3: Мареска получил по заслугам за «развод» пантомиму с автоголом и VAR"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-28T21:16:58.900444+00:00",
-   "title": "🤦 Киммич дернул за волосы — «Бавария» в 0:0 у «Гамбурга» и без Кейна",
-   "body": "«Бавария» сыграла вничью 0:0 с «Гамбургом» и потеряла капитана Киммиха — арбитр выдал красную за дергание соперника за волосы перед перерывом. У «баварцев» вторая ничья подряд, они отстают от «Боруссии» на очко, а за неделю команда успела проиграть «Лиллю» в Лиге чемпионов и приехать на Север без пяти нападающих, включая Кейна. Статистика лишь усугубляет боль: с 2009 года «Бавария» не проигрывала "
-  },
   {
    "time": "2026-11-29T00:31:34.168170+00:00",
    "title": "🟨 Беллингем улетел за «прыжок», а «Реал» — за очками у «Алавеса»",
@@ -1243,8 +1240,13 @@
    "time": "2026-12-12T08:42:20.399761+00:00",
    "title": "🕵️‍♂️ 54 встречи за 9 лет: что обсуждал мэр Манчестера с хозяевами Сити?",
    "body": "Энди Бёрнем утверждает, что всё прозрачно, но опубликованный дневник вызывает вопросы: 54 контакта с «Манчестер Сити», включая ужины, матчи и поездки в Китай, а также личную встречу с Хальдуном аль-Мубараком в 2021 году. В реестре значится и совещание с юристами клуба в разгар дела о 115 нарушениях — тема разговора, конечно же, не раскрывается. Бёрнем отмахивается от «пузыря Вестминстера», но пись"
+  },
+  {
+   "time": "2026-12-12T21:02:02.524433+00:00",
+   "title": "⚽ «Сити» — «Челси» 3:3: Мареска получил по заслугам за «развод» пантомиму с автоголом и VAR",
+   "body": "Энцо Мареска назвал уход из «Челси» разводом, а новая семья в лице «Сити» устраивала бывшей пантомиму на 3:3 с VAR-проверкой смешного автогола после столкновения двух игроков. Хозяева провалили первый тайм, пропустив быстрый фрикик и гол Колвилла от передачи Нето, но Хааланд и дебютант Ндиайе перевернули игру после перерыва. Роджерс и Палмер ответили за «Челси», а в финале Эмильяно Мартинес спас «"
   }
  ],
- "last_post": "2026-12-12T08:42:20.399778+00:00",
+ "last_post": "2026-12-12T21:02:02.524451+00:00",
  "limit_day": "2026-10-25"
 }
