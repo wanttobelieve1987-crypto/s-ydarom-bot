@@ -497,7 +497,8 @@
   "https://www.espn.com/soccer/story/_/id/50735630/usa-ricardo-pepi-psv-eindhoven-atletico-madrid-champions-league",
   "https://www.dailyrecord.co.uk/sport/football/football-news/philippe-clement-number-two-reveals-37966938",
   "https://sporza.be/nl/2026/12/11/9-engelse-ploegen-0-overwinningen-magere-europese-oogst-kan-weleens-gevolgen-hebben-voor-premier-league~1796991089415/",
-  "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -997,10 +998,10 @@
   "usmnt s pepi scores milestone goal to rescue point for psv against atlético",
   "philippe clement number two reveals heart breaking reaction to norwich city manager s cancer diagnosis",
   "9 engelse ploegen 0 overwinningen magere europese oogst kan weleens gevolgen hebben voor premier league",
-  "former france and spurs keeper lloris retires at 39"
+  "former france and spurs keeper lloris retires at 39",
+  "andy burnham had 54 meetings with manchester city officials records show"
  ],
  "recent": [
-  "🤷‍♂️ «Бохум» победил уродливо, но эффективно",
   "🤦 Киммич дернул за волосы — «Бавария» в 0:0 у «Гамбурга» и без Кейна",
   "🟨 Беллингем улетел за «прыжок», а «Реал» — за очками у «Алавеса»",
   "😱 Почеттино в Олд Траффорд: 0:4, гул стадиона и шестое поражение за сезон",
@@ -1039,14 +1040,10 @@
   "⚽ Пепи вступил в историю «ПСВ» юбилейным голом: 50-й забитый через Облака в 85-й минуте спас ничью с «Атлетико» (1:1)",
   "😔 Помощник Клемента плакал за рулём: диагноз друга и безумный график Норвича",
   "⚽ Англия поставила антирекорд: 9 команд — 0 побед в Европе",
-  "🧤 Ллорис ушёл на пенсию: капитан чемпионов мира 2018 года повесил перчатки на гвоздь в 39 лет"
+  "🧤 Ллорис ушёл на пенсию: капитан чемпионов мира 2018 года повесил перчатки на гвоздь в 39 лет",
+  "🕵️‍♂️ 54 встречи за 9 лет: что обсуждал мэр Манчестера с хозяевами Сити?"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-28T17:30:35.659486+00:00",
-   "title": "🤷‍♂️ «Бохум» победил уродливо, но эффективно",
-   "body": "В матче с «Дармштадтом» «Бохум» снова показал беззубую атаку и игру без всякой эстетики. Спасли хозяев только Тимо Хорн и Беркан Таз, которые в одиночку вытащили команду и принесли победу. Три очка в кармане, но баланс в игре всё ещё в поиске."
-  },
   {
    "time": "2026-11-28T21:16:58.900444+00:00",
    "title": "🤦 Киммич дернул за волосы — «Бавария» в 0:0 у «Гамбурга» и без Кейна",
@@ -1241,8 +1238,13 @@
    "time": "2026-12-12T04:28:52.258052+00:00",
    "title": "🧤 Ллорис ушёл на пенсию: капитан чемпионов мира 2018 года повесил перчатки на гвоздь в 39 лет",
    "body": "Рекордсмен Франции по матчам (145) и капитанства (121) провёл 11 лет в «Тоттенхэме», поставив клубный рекорд АПЛ (361 игра) и 149 «сухих» матчей, а также дошёл до финала Лиги чемпионов. После трёх сезонов в Лос-Анджелесе француз решил, что хватит, оставив в активе кубок мира 2018-го и два потерянных финала — на Евро-2016 и ЧМ-2022. Теперь у Ллориса будет время пересчитать перчатки и подумать, как "
+  },
+  {
+   "time": "2026-12-12T08:42:20.399761+00:00",
+   "title": "🕵️‍♂️ 54 встречи за 9 лет: что обсуждал мэр Манчестера с хозяевами Сити?",
+   "body": "Энди Бёрнем утверждает, что всё прозрачно, но опубликованный дневник вызывает вопросы: 54 контакта с «Манчестер Сити», включая ужины, матчи и поездки в Китай, а также личную встречу с Хальдуном аль-Мубараком в 2021 году. В реестре значится и совещание с юристами клуба в разгар дела о 115 нарушениях — тема разговора, конечно же, не раскрывается. Бёрнем отмахивается от «пузыря Вестминстера», но пись"
   }
  ],
- "last_post": "2026-12-12T04:28:52.258070+00:00",
+ "last_post": "2026-12-12T08:42:20.399778+00:00",
  "limit_day": "2026-10-25"
 }
