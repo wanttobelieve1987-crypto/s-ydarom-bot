@@ -496,7 +496,8 @@
   "https://www.record.pt/internacional/competicoes-de-clubes/liga-europa/detalhe/benfica-ofi-creta-em-direto",
   "https://www.espn.com/soccer/story/_/id/50735630/usa-ricardo-pepi-psv-eindhoven-atletico-madrid-champions-league",
   "https://www.dailyrecord.co.uk/sport/football/football-news/philippe-clement-number-two-reveals-37966938",
-  "https://sporza.be/nl/2026/12/11/9-engelse-ploegen-0-overwinningen-magere-europese-oogst-kan-weleens-gevolgen-hebben-voor-premier-league~1796991089415/"
+  "https://sporza.be/nl/2026/12/11/9-engelse-ploegen-0-overwinningen-magere-europese-oogst-kan-weleens-gevolgen-hebben-voor-premier-league~1796991089415/",
+  "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po?at_medium=RSS&at_campaign=rss"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -995,10 +996,10 @@
   "benfica ofi creta 3 0 2 ª parte",
   "usmnt s pepi scores milestone goal to rescue point for psv against atlético",
   "philippe clement number two reveals heart breaking reaction to norwich city manager s cancer diagnosis",
-  "9 engelse ploegen 0 overwinningen magere europese oogst kan weleens gevolgen hebben voor premier league"
+  "9 engelse ploegen 0 overwinningen magere europese oogst kan weleens gevolgen hebben voor premier league",
+  "former france and spurs keeper lloris retires at 39"
  ],
  "recent": [
-  "🎯 BBC: Роналду и Анри — не стандартисты, Шобослай ломает тренд, Янг забил в 39",
   "🤷‍♂️ «Бохум» победил уродливо, но эффективно",
   "🤦 Киммич дернул за волосы — «Бавария» в 0:0 у «Гамбурга» и без Кейна",
   "🟨 Беллингем улетел за «прыжок», а «Реал» — за очками у «Алавеса»",
@@ -1037,14 +1038,10 @@
   "⚽ «Бенфика» ведёт 3:0 над «ОФИ» во втором тайме",
   "⚽ Пепи вступил в историю «ПСВ» юбилейным голом: 50-й забитый через Облака в 85-й минуте спас ничью с «Атлетико» (1:1)",
   "😔 Помощник Клемента плакал за рулём: диагноз друга и безумный график Норвича",
-  "⚽ Англия поставила антирекорд: 9 команд — 0 побед в Европе"
+  "⚽ Англия поставила антирекорд: 9 команд — 0 побед в Европе",
+  "🧤 Ллорис ушёл на пенсию: капитан чемпионов мира 2018 года повесил перчатки на гвоздь в 39 лет"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-28T12:15:55.331793+00:00",
-   "title": "🎯 BBC: Роналду и Анри — не стандартисты, Шобослай ломает тренд, Янг забил в 39",
-   "body": "BBC составил рейтинг лучших исполнителей свободных ударов АПЛ и исключил Роналду с Анри: у них слишком много других голов, чтобы быть известными именно как «стандартисты». Тренд грустный — голов с прямых ударов всё меньше, в топ-25 текущих игроков только Мэддисон, но Шобослай с 15,6% реализации (5 из 32) явно не в курсе кризиса. Рекордсмен по возрасту — Эшли Янг, пробивший «Вулверхэмптон» в 39 лет"
-  },
   {
    "time": "2026-11-28T17:30:35.659486+00:00",
    "title": "🤷‍♂️ «Бохум» победил уродливо, но эффективно",
@@ -1239,8 +1236,13 @@
    "time": "2026-12-11T16:21:03.490144+00:00",
    "title": "⚽ Англия поставила антирекорд: 9 команд — 0 побед в Европе",
    "body": "Впервые в истории страна с девятью представителями закрыла европейский тур без единой победы: пять поражений и четыре ничьи, побив антирекорд Испании, Румынии и Португалии с их семью клубами. Англия всё ещё возглавляет коэффициентный рейтинг УЕФА, но преимущество тает — Германия, Испания и Италия уже дышат в спину, а второе дополнительное место в Лиге чемпионов следующего сезона пока достаётся Пор"
+  },
+  {
+   "time": "2026-12-12T04:28:52.258052+00:00",
+   "title": "🧤 Ллорис ушёл на пенсию: капитан чемпионов мира 2018 года повесил перчатки на гвоздь в 39 лет",
+   "body": "Рекордсмен Франции по матчам (145) и капитанства (121) провёл 11 лет в «Тоттенхэме», поставив клубный рекорд АПЛ (361 игра) и 149 «сухих» матчей, а также дошёл до финала Лиги чемпионов. После трёх сезонов в Лос-Анджелесе француз решил, что хватит, оставив в активе кубок мира 2018-го и два потерянных финала — на Евро-2016 и ЧМ-2022. Теперь у Ллориса будет время пересчитать перчатки и подумать, как "
   }
  ],
- "last_post": "2026-12-11T16:21:03.490164+00:00",
+ "last_post": "2026-12-12T04:28:52.258070+00:00",
  "limit_day": "2026-10-25"
 }
