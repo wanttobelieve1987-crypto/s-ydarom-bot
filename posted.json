@@ -501,7 +501,8 @@
   "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
   "https://www.theguardian.com/football/2026/dec/12/manchester-city-chelsea-premier-league-match-report",
   "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/as-notas-dos-jogadores-do-sporting-diante-do-gil-vicente-ele-soa-a-um-ditador-mas-e-um-libertador",
-  "https://www.record.pt/multimedia/record-na-hora/detalhe/antonio-silva-nao-foi-para-a-turquia-nem-para-a-arabia-saudita-ou-para-um-clube-do-meio-da-tabela-esta-na-premier-league"
+  "https://www.record.pt/multimedia/record-na-hora/detalhe/antonio-silva-nao-foi-para-a-turquia-nem-para-a-arabia-saudita-ou-para-um-clube-do-meio-da-tabela-esta-na-premier-league",
+  "https://www.lequipe.fr/Football/Actualites/La-lazio-remporte-le-derby-de-rome-et-prend-le-large-en-tete-de-la-serie-a/1750635#at_medium=RSS_feeds"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1005,10 +1006,10 @@
   "andy burnham had 54 meetings with manchester city officials records show",
   "rogers and palmer earn chelsea chaotic draw at manchester city amid var drama",
   "as notas dos jogadores do sporting diante do gil vicente ele soa a um ditador mas é um libertador",
-  "antónio silva não foi para a turquia nem para a arábia saudita ou para um clube do meio da tabela está na premier league"
+  "antónio silva não foi para a turquia nem para a arábia saudita ou para um clube do meio da tabela está na premier league",
+  "la lazio remporte le derby de rome et prend le large en tête de la serie a"
  ],
  "recent": [
-  "🐉 «Порту» не побеждает «Спортинг» на «Драгао» уже четыре матча подряд",
   "⚽ Вирц забил, Жакет спасает — Ливерпуль 1:0 на 24-й минуте",
   "⚽ 249-е дерби, 300-й гол и 11-я ничья: «Ливерпуль» снова споткнулся у «Эвертона»",
   "⚽ Арсенал и Сити обменялись ударами и очками: 2-2 с VAR-шоу",
@@ -1047,14 +1048,10 @@
   "🕵️‍♂️ 54 встречи за 9 лет: что обсуждал мэр Манчестера с хозяевами Сити?",
   "⚽ «Сити» — «Челси» 3:3: Мареска получил по заслугам за «развод» пантомиму с автоголом и VAR",
   "⚽ Залазар с лавки хет-триком раздавил «Жил Висенте» в Барселосе",
-  "😭 Силва расплакался на эфире: «Евро-2024» сломал беньфикиста сильнее любого форварда"
+  "😭 Силва расплакался на эфире: «Евро-2024» сломал беньфикиста сильнее любого форварда",
+  "⚡ Лацио укусила Рому в дерби и ушла на +6"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-29T08:40:40.212576+00:00",
-   "title": "🐉 «Порту» не побеждает «Спортинг» на «Драгао» уже четыре матча подряд",
-   "body": "«Сине-белые» не могут обыграть «Спортинг» дома с 2021 года — четыре встречи, ноль побед, и в воскресенье в 12-м туре Лиги на «Драгао» придётся ломать эту злополучную серию. «Львы» давно стали главным кошмаром драконов на их поле, и статистика только подтверждает: у «Порту» нет более неудобного соперника в своем зале. Болельщики ждут разрыва череды, иначе антирекорд станет историей."
-  },
   {
    "time": "2026-11-29T12:29:50.432779+00:00",
    "title": "⚽ Вирц забил, Жакет спасает — Ливерпуль 1:0 на 24-й минуте",
@@ -1249,8 +1246,13 @@
    "time": "2026-12-13T09:18:57.244850+00:00",
    "title": "😭 Силва расплакался на эфире: «Евро-2024» сломал беньфикиста сильнее любого форварда",
    "body": "Субдиректор Record Витор Пинто в «Record na Hora» разобрал интервью Антониу Силвы Canal 11: бывший стопер «Бенфики» признался, что критика после Евро довела его до слёз, а семью поставила на край. Признался: турнир давил сильнее любого форварда. В открытой части материала — только эмоции, про будущее защитника ни слова."
+  },
+  {
+   "time": "2026-12-13T14:27:38.629399+00:00",
+   "title": "⚡ Лацио укусила Рому в дерби и ушла на +6",
+   "body": "Неуязвимые «орлы» Гаттузо выстояли в жарком дерби с «Ромой» 2:1 и, пока «Интер» с «Миланом» лишь готовятся к старту, уже обеспечили себе шесть очков опережения. В сезоне Лацио отказывается проигрывать — ноль поражений и лидерство, пахнущее новогодним подарком для фанатов. Гаттузо, кажется, привез в Рим не только характер, но и рецепт неуязвимости."
   }
  ],
- "last_post": "2026-12-13T09:18:57.244867+00:00",
+ "last_post": "2026-12-13T14:27:38.629416+00:00",
  "limit_day": "2026-10-25"
 }
