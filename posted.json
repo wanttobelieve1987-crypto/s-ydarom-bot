@@ -502,7 +502,8 @@
   "https://www.theguardian.com/football/2026/dec/12/manchester-city-chelsea-premier-league-match-report",
   "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/as-notas-dos-jogadores-do-sporting-diante-do-gil-vicente-ele-soa-a-um-ditador-mas-e-um-libertador",
   "https://www.record.pt/multimedia/record-na-hora/detalhe/antonio-silva-nao-foi-para-a-turquia-nem-para-a-arabia-saudita-ou-para-um-clube-do-meio-da-tabela-esta-na-premier-league",
-  "https://www.lequipe.fr/Football/Actualites/La-lazio-remporte-le-derby-de-rome-et-prend-le-large-en-tete-de-la-serie-a/1750635#at_medium=RSS_feeds"
+  "https://www.lequipe.fr/Football/Actualites/La-lazio-remporte-le-derby-de-rome-et-prend-le-large-en-tete-de-la-serie-a/1750635#at_medium=RSS_feeds",
+  "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1007,10 +1008,10 @@
   "rogers and palmer earn chelsea chaotic draw at manchester city amid var drama",
   "as notas dos jogadores do sporting diante do gil vicente ele soa a um ditador mas é um libertador",
   "antónio silva não foi para a turquia nem para a arábia saudita ou para um clube do meio da tabela está na premier league",
-  "la lazio remporte le derby de rome et prend le large en tête de la serie a"
+  "la lazio remporte le derby de rome et prend le large en tête de la serie a",
+  "who blended into the bleakness player ratings for crystal palace v man utd"
  ],
  "recent": [
-  "⚽ Вирц забил, Жакет спасает — Ливерпуль 1:0 на 24-й минуте",
   "⚽ 249-е дерби, 300-й гол и 11-я ничья: «Ливерпуль» снова споткнулся у «Эвертона»",
   "⚽ Арсенал и Сити обменялись ударами и очками: 2-2 с VAR-шоу",
   "⚽ «Хартс» отомстил «Селтику» за 1:7 — 3:1 и скандал с фанатом",
@@ -1049,14 +1050,10 @@
   "⚽ «Сити» — «Челси» 3:3: Мареска получил по заслугам за «развод» пантомиму с автоголом и VAR",
   "⚽ Залазар с лавки хет-триком раздавил «Жил Висенте» в Барселосе",
   "😭 Силва расплакался на эфире: «Евро-2024» сломал беньфикиста сильнее любого форварда",
-  "⚡ Лацио укусила Рому в дерби и ушла на +6"
+  "⚡ Лацио укусила Рому в дерби и ушла на +6",
+  "⚽ Дно лиги ударило по вершине: «Кристал Пэлас» обыграл «Манчестер Юнайтед»"
  ],
  "day_posts": [
-  {
-   "time": "2026-11-29T12:29:50.432779+00:00",
-   "title": "⚽ Вирц забил, Жакет спасает — Ливерпуль 1:0 на 24-й минуте",
-   "body": "Ливерпуль ведёт 1:0 на 24-й минуте: Вирц реализовал пас Шобослая после ужасного заголовка О'Брайена, а Эвертон пока ограничивается фрикиками и рывками Диблинга. Алиссон отразил опасный фрикик Гарнера, а Жакет заблокировал удар так, будто «МЮ» зря заплатили за Йоро — французский конвейер центральных защитников работает без сбоев."
-  },
   {
    "time": "2026-11-29T17:48:07.752522+00:00",
    "title": "⚽ 249-е дерби, 300-й гол и 11-я ничья: «Ливерпуль» снова споткнулся у «Эвертона»",
@@ -1251,8 +1248,13 @@
    "time": "2026-12-13T14:27:38.629399+00:00",
    "title": "⚡ Лацио укусила Рому в дерби и ушла на +6",
    "body": "Неуязвимые «орлы» Гаттузо выстояли в жарком дерби с «Ромой» 2:1 и, пока «Интер» с «Миланом» лишь готовятся к старту, уже обеспечили себе шесть очков опережения. В сезоне Лацио отказывается проигрывать — ноль поражений и лидерство, пахнущее новогодним подарком для фанатов. Гаттузо, кажется, привез в Рим не только характер, но и рецепт неуязвимости."
+  },
+  {
+   "time": "2026-12-14T01:20:49.005141+00:00",
+   "title": "⚽ Дно лиги ударило по вершине: «Кристал Пэлас» обыграл «Манчестер Юнайтед»",
+   "body": "«Кристал Пэлас», прибитый гвоздями к дну АПЛ, уронил «Манчестер Юнайтед» на «Селхерст-Парке» — 2:1, дубль Матеты и 8 баллов в судейке. У гостей только Хевин выбился на «четвёрку», Далот по BBC «растворился в унылости», а Зиркзе ограничился шестеркой и упущенным голевым моментом. Юнайтед проигрывает там, где обязан брать очки, и это уже похоже на системный кризис."
   }
  ],
- "last_post": "2026-12-13T14:27:38.629416+00:00",
+ "last_post": "2026-12-14T01:20:49.005158+00:00",
  "limit_day": "2026-10-25"
 }
