@@ -513,7 +513,8 @@
   "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park",
   "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
   "https://www.lequipe.fr/Football/Actualites/Une-bagarre-dingue-en-coupe-d-italie-entre-viery-et-scott-mctominay-qui-sort-avec-la-bouche-en-sang/1751446#at_medium=RSS_feeds",
-  "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report"
+  "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
+  "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1029,10 +1030,10 @@
   "newcastle confirm plan to leave st james park for new 1 3bn leazes park stadium",
   "arsenal agree deal to appoint cushing as manager",
   "une bagarre dingue en coupe d italie entre viery et scott mctominay qui sort avec la bouche en sang",
-  "muñoz at the double as liverpool sweep aside bournemouth to reach carabao cup semis"
+  "muñoz at the double as liverpool sweep aside bournemouth to reach carabao cup semis",
+  "timber stunner sends palace past sunderland into carabao cup semis"
  ],
  "recent": [
-  "⚽ Первая «Ромы» и промах Малена: «Болонья» держит ноль",
   "⚽ Алонсо разгромил родной «Ливерпуль» 0:3: Барколу улетел, «Челси» в трёх очках от вершины",
   "⚽ «МЮ» разгромил Ковентри после осады базы фанатами",
   "⚽ «Барса» разгромила «Сельту» — Раphinья в компании Месси и Роналду",
@@ -1071,14 +1072,10 @@
   "🏗 «Ньюкасл» за £1.3 млрд уйдёт в Леазес-Парк: пройдёт ли план у зелёных?",
   "🤔 «Арсенал» берет Кашингера: 6 трофеев с «Сити» и 12 очков до «Челси»",
   "🥊 Мактоминей и Виери разобрались по-боксерски после пенальти",
-  "⚽ 4 гола за 22 минуты: «Ливерпуль» проснулся и в 21-й раз в полуфинале"
+  "⚽ 4 гола за 22 минуты: «Ливерпуль» проснулся и в 21-й раз в полуфинале",
+  "⚽ Тимбер стреляет, «Пэлас» в полуфинале — в воскресенье дуэль с «Сандерлендом»"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-05T09:00:00.313121+00:00",
-   "title": "⚽ Первая «Ромы» и промах Малена: «Болонья» держит ноль",
-   "body": "«Рома» впервые в сезоне попробовала вкус поражения — 0:1 на поле «Болоньи», где единственный гол забил Томмазо Побега. На замену выбежал Дойнел Мален и сразу промахнулся с пенальти, а в добавленное время ещё и перевернутый удар не смог дооформить. «Волки» осаждали чужие ворота всю вторую половину и нагенерировали гору моментов, но мяч в сеть так и не полез — Лацио остаётся одиноким лидером. 😤"
-  },
   {
    "time": "2026-12-05T17:59:15.585371+00:00",
    "title": "⚽ Алонсо разгромил родной «Ливерпуль» 0:3: Барколу улетел, «Челси» в трёх очках от вершины",
@@ -1273,8 +1270,13 @@
    "time": "2026-12-17T03:14:55.660010+00:00",
    "title": "⚽ 4 гола за 22 минуты: «Ливерпуль» проснулся и в 21-й раз в полуфинале",
    "body": "«Ливерпуль» за 22 минуты забил столько, сколько за пять прошлых матчей, и снёс «Борнмут» 4:2 — 21-й полуфинал Кубка Лиги в кармане. Ираола отдал старт юным и ротационным: Макконнелл открыл счёт в профи, Нёни забил первый гол за клуб, а Муньос за 34,5 млн фунтов оформил дубль. Роуз жалуется: «Слишком легко пропускаем», но гости всё равно забили дважды и пугали после перерыва. Фринпонг был везде, Ти"
+  },
+  {
+   "time": "2026-12-17T07:48:12.365998+00:00",
+   "title": "⚽ Тимбер стреляет, «Пэлас» в полуфинале — в воскресенье дуэль с «Сандерлендом»",
+   "body": "«Кристал Пэлас» обыграл «Сандерленд» 1:0 благодаря удару Квентина Тимбера на 42-й минуте и вышел в полуфинал Кубка Лиги в компании «Сити» и «Ливерпуля». Для Томаса Фрэнка это вторая победа подряд впервые с сентября, причем тренер сменил девять игроков по сравнению с матчем против «Манчестер Юнайтед», а Хендерсон сохранил сухие ворота. Забитый гол стал классным бонусом к дню братьев Тимберов: в тот"
   }
  ],
- "last_post": "2026-12-17T03:14:55.660030+00:00",
+ "last_post": "2026-12-17T07:48:12.366015+00:00",
  "limit_day": "2026-10-25"
 }
