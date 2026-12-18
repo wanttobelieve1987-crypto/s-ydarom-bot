@@ -518,7 +518,8 @@
   "https://football-italia.net/report-jorginho-handed-four-month-doping-ban/",
   "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
   "https://nos.nl/l/2644430",
-  "https://sporza.be/nl/2026/12/17/in-1-8e-finales-is-belgisch-onderonsje-zelfs-mogelijk-zo-ziet-het-vervolg-in-de-conference-league-eruit-voor-gent-en-stvv~1797522081807/"
+  "https://sporza.be/nl/2026/12/17/in-1-8e-finales-is-belgisch-onderonsje-zelfs-mogelijk-zo-ziet-het-vervolg-in-de-conference-league-eruit-voor-gent-en-stvv~1797522081807/",
+  "https://www.lequipe.fr/Football/Actualites/Lasse-par-son-faible-temps-de-jeu-endrick-ne-se-projette-plus-au-real-madrid-je-veux-partir/1751713#at_medium=RSS_feeds"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1039,10 +1040,10 @@
   "report jorginho handed four month ban after failing anti doping test",
   "ex england star ince charged with assaulting police officer",
   "tiental ajax verliest in slotfase van getafe en moet tussenronde conference league spelen",
-  "in 1 8e finales is belgisch onderonsje zelfs mogelijk zo ziet het vervolg in de conference league eruit voor gent en stvv"
+  "in 1 8e finales is belgisch onderonsje zelfs mogelijk zo ziet het vervolg in de conference league eruit voor gent en stvv",
+  "lassé par son faible temps de jeu endrick ne se projette plus au real madrid je veux partir"
  ],
  "recent": [
-  "⚖️ «Сити» надуло доходы на £900 млн, а шех Мансур «ниче не видел» 🤷‍♂️",
   "⚽ 11 голов и 3 камбэка: «Бетис» вырвал победу у «Атлетико» в безумии",
   "⚽ Сориано врал комиссии, Мансур «не знал» — 958 страниц о схеме Сити на £900 млн",
   "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Шотландия может остаться без Хампдена на Евро-2028",
@@ -1081,14 +1082,10 @@
   "😅 Жоржиньо обманул систему: 4 месяца вместо 4 лет за диуретик",
   "🚔 Инс с руля — на скамью подсудимых: 53 матча за Англию закончились обвинением в драке с полицейским",
   "🔴 «Аякс» в меньшинстве вел 1:0 до 80-й минуты, а потом отдал «Хетафе» матч 1:2",
-  "🇧🇪 Гент в плей-офф, Синт-Трауидден в 1/8: бельгийское дерби в Conference League?"
+  "🇧🇪 Гент в плей-офф, Синт-Трауидден в 1/8: бельгийское дерби в Conference League?",
+  "🚪 Эндрик требует ухода из «Реала» после триумфа в Кубке короля"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-06T17:52:24.130356+00:00",
-   "title": "⚖️ «Сити» надуло доходы на £900 млн, а шех Мансур «ниче не видел» 🤷‍♂️",
-   "body": "Полный вердикт в 958 страниц установил: минимум восемь топов «Сити» — аль-Мубарак, Сориано и «архитектор» Пирс, которого комиссия обвинила в последовательной лжи, — знали о фиктивных £900 млн спонсорских доходах. При этом шех Мансур, по версии следствия, остался в неведении, что крайне удобно для британского кабинета и мэра Манчестера Энди Бернхэма с его 14 скрытыми встречами с руководством клуба."
-  },
   {
    "time": "2026-12-07T01:09:39.096169+00:00",
    "title": "⚽ 11 голов и 3 камбэка: «Бетис» вырвал победу у «Атлетико» в безумии",
@@ -1283,8 +1280,13 @@
    "time": "2026-12-18T00:59:27.056233+00:00",
    "title": "🇧🇪 Гент в плей-офф, Синт-Трауидден в 1/8: бельгийское дерби в Conference League?",
    "body": "«Синт-Трауидден» занял 5-е место и пролез в 1/8 финала сразу, а «Гент» на 12-й строке застрял в плей-офф с «Эгнатией» или ЦСКА София — решат 18 и 25 февраля. Если буффало пролезут, в марте их ждёт возможный матч с соотечественниками или «Брайтоном», а Труйенарам до 11 марта можно не выходить из кровати. Лотерея 15 января расставит всё по полочкам, но бельгийское подворотье в еврокубках уже пахнет."
+  },
+  {
+   "time": "2026-12-18T02:11:41.511596+00:00",
+   "title": "🚪 Эндрик требует ухода из «Реала» после триумфа в Кубке короля",
+   "body": "По данным L'Équipe, бразилец устал разогревать скамейку запасных и сразу после победы в турнире прямо заявил: хочет уйти зимой. Мало минут, завышенные амбиции — и талант уже не вписывается в мадридский проект. Январское окно ещё закрыто, но сага вокруг форварда набирает обороты."
   }
  ],
- "last_post": "2026-12-18T00:59:27.056250+00:00",
+ "last_post": "2026-12-18T02:11:41.511610+00:00",
  "limit_day": "2026-10-25"
 }
