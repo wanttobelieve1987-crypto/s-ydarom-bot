@@ -519,7 +519,8 @@
   "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
   "https://nos.nl/l/2644430",
   "https://sporza.be/nl/2026/12/17/in-1-8e-finales-is-belgisch-onderonsje-zelfs-mogelijk-zo-ziet-het-vervolg-in-de-conference-league-eruit-voor-gent-en-stvv~1797522081807/",
-  "https://www.lequipe.fr/Football/Actualites/Lasse-par-son-faible-temps-de-jeu-endrick-ne-se-projette-plus-au-real-madrid-je-veux-partir/1751713#at_medium=RSS_feeds"
+  "https://www.lequipe.fr/Football/Actualites/Lasse-par-son-faible-temps-de-jeu-endrick-ne-se-projette-plus-au-real-madrid-je-veux-partir/1751713#at_medium=RSS_feeds",
+  "https://www.dailyrecord.co.uk/sport/football/football-match-reports/wouter-vrancken-lion-hearts-secure-37990215"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1041,10 +1042,10 @@
   "ex england star ince charged with assaulting police officer",
   "tiental ajax verliest in slotfase van getafe en moet tussenronde conference league spelen",
   "in 1 8e finales is belgisch onderonsje zelfs mogelijk zo ziet het vervolg in de conference league eruit voor gent en stvv",
-  "lassé par son faible temps de jeu endrick ne se projette plus au real madrid je veux partir"
+  "lassé par son faible temps de jeu endrick ne se projette plus au real madrid je veux partir",
+  "wouter vrancken and his lion hearts secure conference league progress as braga and mato spark wild scenes in cyprus"
  ],
  "recent": [
-  "⚽ 11 голов и 3 камбэка: «Бетис» вырвал победу у «Атлетико» в безумии",
   "⚽ Сориано врал комиссии, Мансур «не знал» — 958 страниц о схеме Сити на £900 млн",
   "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Шотландия может остаться без Хампдена на Евро-2028",
   "🏆 Кубок Англии: «Экстер» ждёт реванш за 1:10, Почеттино вернётся в «Челси» врагом",
@@ -1083,14 +1084,10 @@
   "🚔 Инс с руля — на скамью подсудимых: 53 матча за Англию закончились обвинением в драке с полицейским",
   "🔴 «Аякс» в меньшинстве вел 1:0 до 80-й минуты, а потом отдал «Хетафе» матч 1:2",
   "🇧🇪 Гент в плей-офф, Синт-Трауидден в 1/8: бельгийское дерби в Conference League?",
-  "🚪 Эндрик требует ухода из «Реала» после триумфа в Кубке короля"
+  "🚪 Эндрик требует ухода из «Реала» после триумфа в Кубке короля",
+  "⚽ «Хартс» в плей-офф Конференс-лиги: 2:0 «Пафосу» и почти миллион фунтов"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-07T01:09:39.096169+00:00",
-   "title": "⚽ 11 голов и 3 камбэка: «Бетис» вырвал победу у «Атлетико» в безумии",
-   "body": "На «Метаropolitано» «Атлетико» трижды уходил в отрыв и трижды пропускал ответные удары, но в добавленное время «Бетис» Пеellegrini забил одиннадцатый гол матча и унёс три очка. Симеоне остаётся только гадать, как его команда смогла пропустить столько за один вечер после стольких переворотов. Футбол порой перестаёт быть спортом и превращается в чистый сюрреализм — и слава богу за такие вечера."
-  },
   {
    "time": "2026-12-07T10:31:29.234005+00:00",
    "title": "⚽ Сориано врал комиссии, Мансур «не знал» — 958 страниц о схеме Сити на £900 млн",
@@ -1285,8 +1282,13 @@
    "time": "2026-12-18T02:11:41.511596+00:00",
    "title": "🚪 Эндрик требует ухода из «Реала» после триумфа в Кубке короля",
    "body": "По данным L'Équipe, бразилец устал разогревать скамейку запасных и сразу после победы в турнире прямо заявил: хочет уйти зимой. Мало минут, завышенные амбиции — и талант уже не вписывается в мадридский проект. Январское окно ещё закрыто, но сага вокруг форварда набирает обороты."
+  },
+  {
+   "time": "2026-12-18T07:08:41.467182+00:00",
+   "title": "⚽ «Хартс» в плей-офф Конференс-лиги: 2:0 «Пафосу» и почти миллион фунтов",
+   "body": "Эдинбургский «Хартс» обыграл «Пафос» 2:0 на Кипре и стал первым шотландским клубом вне «Олд Фирма», пробившимся в плей-офф современных еврокубков. После одного очка за четыре матча команда Вранккена взяла две победы подряд, заработала почти миллион фунтов и в феврале сыграет с «Нордшеландом» или «Копенгагеном». Фанаты в полупустом стадионе Лимассола подкалывали хозяев криками «какая мерзкая домашн"
   }
  ],
- "last_post": "2026-12-18T02:11:41.511610+00:00",
+ "last_post": "2026-12-18T07:08:41.467199+00:00",
  "limit_day": "2026-10-25"
 }
