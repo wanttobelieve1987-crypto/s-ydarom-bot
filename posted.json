@@ -525,7 +525,8 @@
   "https://football-italia.net/chiesa-liverpool-exit-january-serie-a-not-only/",
   "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
   "https://football-italia.net/serie-a-frosinone-2-6-lazio-gattuso-bulldozer/",
-  "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city"
+  "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+  "https://www.lequipe.fr/Football/Actualites/Le-bayern-munich-rebondit-en-battant-le-werder-breme-avec-un-but-de-dayot-upamecano/1751963#at_medium=RSS_feeds"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1053,10 +1054,10 @@
   "chiesa eyes january liverpool exit but serie a return not his only option",
   "dangerous manchester united too good to go down insists mikel arteta",
   "serie a frosinone 2 6 lazio gattuso bulldozes alvini in friday night thriller",
-  "premier league news pochettino denies united must spend big and backs rashford"
+  "premier league news pochettino denies united must spend big and backs rashford",
+  "le bayern munich rebondit en battant le werder brême avec un but de dayot upamecano"
  ],
  "recent": [
-  "⚽ ПСЖ забил 20 за 4 матча, но атаки больше нет: у фаворитов ЛЧ свои боли",
   "⚽ Рафинья взломал «Сити»: 63-й гол Халанда не спас «граждан»",
   "💥 «Бавария» без звезд пала 3:5 от «Славии»: конец серии с 2013 года и топ-8 под угрозой",
   "⚡ Эриксен уходит по-своему: 34 года, шок ИКД и ни слова о запрете врачей",
@@ -1095,14 +1096,10 @@
   "🔴 Две минуты за полсезона: Кьеза бежит из «Ливерпуля» спасать карьеру",
   "😱 Артета: «МЮ» не вылетит, но 18 матчей без «сухой» — антирекорд с 1964 года!",
   "🦅 Ровелла ждал 100 матчей первый гол, а «Лацио» разгромило Фрозиноне 6:2",
-  "😱 Почеттино: £300 млн не спасут от вылета, Рашфорд без наказания и уход таланта в Реал"
+  "😱 Почеттино: £300 млн не спасут от вылета, Рашфорд без наказания и уход таланта в Реал",
+  "⚽ «Бавария» вылечилась от кризиса за 90 минут"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-08T14:20:28.353087+00:00",
-   "title": "⚽ ПСЖ забил 20 за 4 матча, но атаки больше нет: у фаворитов ЛЧ свои боли",
-   "body": "ПСЖ разнесли соперников 20 голами за первые четыре матча сезона, но разорванные крестообразные Кварацхелии и Дуэ, плюс уход Барколы в «Ливерпуль», лишили клуб трёх четверт чемпионской атаки. «Сити» набирает очки в темпе борца за выживание, хотя по xG играет за титул: за девять матчей 13 забитых при 14,8 xG и 14 пропущенных при 9,8 xG — разница в шесть голов чисто на удаче. Над клубом всё ещё висят"
-  },
   {
    "time": "2026-12-09T00:19:59.848109+00:00",
    "title": "⚽ Рафинья взломал «Сити»: 63-й гол Халанда не спас «граждан»",
@@ -1297,8 +1294,13 @@
    "time": "2026-12-18T21:09:25.269096+00:00",
    "title": "😱 Почеттино: £300 млн не спасут от вылета, Рашфорд без наказания и уход таланта в Реал",
    "body": "Почеттино уверен: «Юнайтеду» не нужно сжигать £300 млн в январе за выживание — его «Тоттенхэм» 18 месяцев не тратил фунт и дошёл до финала ЛЧ. «Красные дьяволы» 19-е, Рашфорд после ночного клуба прошел приватную беседу о дисциплине, но наказания не последует. Тем временем 16-летний ДЖ Гэбриел уходит в «Реал»: «Юнайтед» получит компенсацию и процент от перепродажи, но в клубе беспокоятся за благопо"
+  },
+  {
+   "time": "2026-12-19T00:26:01.041971+00:00",
+   "title": "⚽ «Бавария» вылечилась от кризиса за 90 минут",
+   "body": "«Бавария» дома разобрала «Вердер» 2:0 и наконец прервала чёртовую полосу неудач — голы Луиса Диаса и Упамекано стали идеальным лекарством для команды. Французский центральный защитник не только забил, но и напомнил, что умеет играть в футбол. Мюнхенцы доминировали так, будто вспомнили, зачем им платят миллионы. Теперь есть повод улыбнуться перед следующим вызовом."
   }
  ],
- "last_post": "2026-12-18T21:09:25.269115+00:00",
+ "last_post": "2026-12-19T00:26:01.042016+00:00",
  "limit_day": "2026-10-25"
 }
