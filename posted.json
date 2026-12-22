@@ -529,7 +529,8 @@
   "https://www.lequipe.fr/Football/Actualites/Le-bayern-munich-rebondit-en-battant-le-werder-breme-avec-un-but-de-dayot-upamecano/1751963#at_medium=RSS_feeds",
   "https://www.kicker.de/barella-lupft-esposito-mit-der-hacke-inter-siegt-klar-gegen-lecce-1282452/video#omrss",
   "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+  "https://www.lequipe.fr/Football/Actualites/L-audience-en-appel-de-manchester-city-est-terminee-le-verdict-attendu-en-janvier/1752616#at_medium=RSS_feeds"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1061,10 +1062,10 @@
   "le bayern munich rebondit en battant le werder brême avec un but de dayot upamecano",
   "barella lupft esposito mit der hacke inter siegt klar gegen lecce",
   "rangers deeply concerned over rommens penalty denial",
-  "alysson double helps 10 man villa beat chelsea to extend unbeaten run"
+  "alysson double helps 10 man villa beat chelsea to extend unbeaten run",
+  "l audience en appel de manchester city est terminée le verdict attendu en janvier"
  ],
  "recent": [
-  "💔 Конец эпохи Эриксена: легенда уходит красиво",
   "⚽ Мбаппé забил дубль, «Реал» разгромил «Арсенал» 4:2 и в 1/8 финала ЛЧ",
   "⚽ «Ливерпуль» провалился дома от «Порто» — 1:2 в финале матча",
   "⚽ «Бенфика» ведёт 3:0 над «ОФИ» во втором тайме",
@@ -1103,14 +1104,10 @@
   "⚽ «Бавария» вылечилась от кризиса за 90 минут",
   "🦂 Интер снёс Лечче 5:0 — Барелла чипом, Эспозито пяткой",
   "🏆 «Рейнджерс» взяли кубок, но в ярости: VAR изучил пенальти Ромменса пару секунд",
-  "⚽ «Астон Вилла» в десятке обыграл «Челси» и удлинил серию до 12 матчей"
+  "⚽ «Астон Вилла» в десятке обыграл «Челси» и удлинил серию до 12 матчей",
+  "⚖️ Апелляция «Сити» окончена: вердикт по финансам — в январе"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-09T16:25:07.697503+00:00",
-   "title": "💔 Конец эпохи Эриксена: легенда уходит красиво",
-   "body": "Кристиан Эриксен официально объявил о завершении карьеры в возрасте 34 лет. О решении датчанина стало известно из его Instagram. После второго сердечного приступа, случившегося этим летом, возвращение на поле стало практически невозможным. Как сообщает L'Équipe, футболист оставался без клуба еще с сентября. 🇩🇰"
-  },
   {
    "time": "2026-12-10T04:32:41.739496+00:00",
    "title": "⚽ Мбаппé забил дубль, «Реал» разгромил «Арсенал» 4:2 и в 1/8 финала ЛЧ",
@@ -1305,8 +1302,13 @@
    "time": "2026-12-22T01:19:38.961064+00:00",
    "title": "⚽ «Астон Вилла» в десятке обыграл «Челси» и удлинил серию до 12 матчей",
    "body": "Аллисон забил дубль, и даже удаление Жоау Гомеша не помешало «виллам» победить «Челси» на «Стэмфорд-Бридже» 2:0 — серия без поражений Эмери достигла двенадцати матчей в АПЛ. Уэлбек и Жоау Педро дважды отметились за «синих», но VAR каждый раз отменял голы за абсайдом: видимо, технологии решили компенсировать «Астон Вилле» игру в десятке. Получается, в меньшинстве можно играть не только в оборону, н"
+  },
+  {
+   "time": "2026-12-22T10:02:49.928453+00:00",
+   "title": "⚖️ Апелляция «Сити» окончена: вердикт по финансам — в январе",
+   "body": "Апелляция «Манчестер Сити» по делу о нарушении финансовых правил Премьер-лиги завершилась: вердикт ожидается в январе, пишет The Times. В первой инстанции клуб признали виновным во множестве нарушений, так что интрига только нарастает. Половина Англии уже закупает попкорн, а вторая молится за сохранность титулов."
   }
  ],
- "last_post": "2026-12-22T01:19:38.961086+00:00",
+ "last_post": "2026-12-22T10:02:49.928473+00:00",
  "limit_day": "2026-10-25"
 }
