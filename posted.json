@@ -528,7 +528,8 @@
   "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
   "https://www.lequipe.fr/Football/Actualites/Le-bayern-munich-rebondit-en-battant-le-werder-breme-avec-un-but-de-dayot-upamecano/1751963#at_medium=RSS_feeds",
   "https://www.kicker.de/barella-lupft-esposito-mit-der-hacke-inter-siegt-klar-gegen-lecce-1282452/video#omrss",
-  "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1059,10 +1060,10 @@
   "premier league news pochettino denies united must spend big and backs rashford",
   "le bayern munich rebondit en battant le werder brême avec un but de dayot upamecano",
   "barella lupft esposito mit der hacke inter siegt klar gegen lecce",
-  "rangers deeply concerned over rommens penalty denial"
+  "rangers deeply concerned over rommens penalty denial",
+  "alysson double helps 10 man villa beat chelsea to extend unbeaten run"
  ],
  "recent": [
-  "⚡ Эриксен уходит по-своему: 34 года, шок ИКД и ни слова о запрете врачей",
   "💔 Конец эпохи Эриксена: легенда уходит красиво",
   "⚽ Мбаппé забил дубль, «Реал» разгромил «Арсенал» 4:2 и в 1/8 финала ЛЧ",
   "⚽ «Ливерпуль» провалился дома от «Порто» — 1:2 в финале матча",
@@ -1101,14 +1102,10 @@
   "😱 Почеттино: £300 млн не спасут от вылета, Рашфорд без наказания и уход таланта в Реал",
   "⚽ «Бавария» вылечилась от кризиса за 90 минут",
   "🦂 Интер снёс Лечче 5:0 — Барелла чипом, Эспозито пяткой",
-  "🏆 «Рейнджерс» взяли кубок, но в ярости: VAR изучил пенальти Ромменса пару секунд"
+  "🏆 «Рейнджерс» взяли кубок, но в ярости: VAR изучил пенальти Ромменса пару секунд",
+  "⚽ «Астон Вилла» в десятке обыграл «Челси» и удлинил серию до 12 матчей"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-09T13:35:51.295294+00:00",
-   "title": "⚡ Эриксен уходит по-своему: 34 года, шок ИКД и ни слова о запрете врачей",
-   "body": "Кристиан Эриксен в 34 года повесил ботинки на гвоздь, завершив путь от «Аякса» и «Тоттенхэма» через «Интер», «Брентфорд» и «Манчестер Юнайтед» до «Вольфсбурга» с 151 матчем за сборную Дании. Решающим аргументом стало повторное обрушение в июне под Оденсе, когда имплантированный дефибриллятор выдал разряд, — при этом врачи не запрещали ему играть. «Футбол была всей моей идентичностью», — признался "
-  },
   {
    "time": "2026-12-09T16:25:07.697503+00:00",
    "title": "💔 Конец эпохи Эриксена: легенда уходит красиво",
@@ -1303,8 +1300,13 @@
    "time": "2026-12-19T13:09:34.682438+00:00",
    "title": "🏆 «Рейнджерс» взяли кубок, но в ярости: VAR изучил пенальти Ромменса пару секунд",
    "body": "«Рейнджерс» обыграл «Хибс» 1:0 в финале Premier Sports Cup, но вместо праздника клуб выпустил гневное заявление: VAR потратил на эпизод с Ромменсом всего несколько секунд и даже не остановил игру для ревью. Коллум признал, что планка для пенальти слишком низка, но при этом поддержал Уолша, решившего, что левый защитник просто театрал. В Айброуксе убеждены: проблема не в одной ошибке, а в полном от"
+  },
+  {
+   "time": "2026-12-22T01:19:38.961064+00:00",
+   "title": "⚽ «Астон Вилла» в десятке обыграл «Челси» и удлинил серию до 12 матчей",
+   "body": "Аллисон забил дубль, и даже удаление Жоау Гомеша не помешало «виллам» победить «Челси» на «Стэмфорд-Бридже» 2:0 — серия без поражений Эмери достигла двенадцати матчей в АПЛ. Уэлбек и Жоау Педро дважды отметились за «синих», но VAR каждый раз отменял голы за абсайдом: видимо, технологии решили компенсировать «Астон Вилле» игру в десятке. Получается, в меньшинстве можно играть не только в оборону, н"
   }
  ],
- "last_post": "2026-12-19T13:09:34.682454+00:00",
+ "last_post": "2026-12-22T01:19:38.961086+00:00",
  "limit_day": "2026-10-25"
 }
