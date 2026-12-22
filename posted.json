@@ -531,7 +531,8 @@
   "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
   "https://www.lequipe.fr/Football/Actualites/L-audience-en-appel-de-manchester-city-est-terminee-le-verdict-attendu-en-janvier/1752616#at_medium=RSS_feeds",
-  "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
+  "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+  "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1065,10 +1066,10 @@
   "rangers deeply concerned over rommens penalty denial",
   "alysson double helps 10 man villa beat chelsea to extend unbeaten run",
   "l audience en appel de manchester city est terminée le verdict attendu en janvier",
-  "six members of diego maradona s medical team convicted over footballer s death"
+  "six members of diego maradona s medical team convicted over footballer s death",
+  "gustav isaksen double fires lazio to supercoppa glory against inter"
  ],
  "recent": [
-  "⚽ «Ливерпуль» провалился дома от «Порто» — 1:2 в финале матча",
   "⚽ «Бенфика» ведёт 3:0 над «ОФИ» во втором тайме",
   "⚽ Пепи вступил в историю «ПСВ» юбилейным голом: 50-й забитый через Облака в 85-й минуте спас ничью с «Атлетико» (1:1)",
   "😔 Помощник Клемента плакал за рулём: диагноз друга и безумный график Норвича",
@@ -1107,14 +1108,10 @@
   "🏆 «Рейнджерс» взяли кубок, но в ярости: VAR изучил пенальти Ромменса пару секунд",
   "⚽ «Астон Вилла» в десятке обыграл «Челси» и удлинил серию до 12 матчей",
   "⚖️ Апелляция «Сити» окончена: вердикт по финансам — в январе",
-  "⚖️ Приговор по делу Маррадоны: невролог — 10 лет, психиатр — 9, медсестры — условно"
+  "⚖️ Приговор по делу Маррадоны: невролог — 10 лет, психиатр — 9, медсестры — условно",
+  "🏆 Лацио украла Суперкубок у Интера в Сан-Сиро: первый трофей с 2019 года"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-10T06:48:56.273059+00:00",
-   "title": "⚽ «Ливерпуль» провалился дома от «Порто» — 1:2 в финале матча",
-   "body": "Красные вели со счётом 1:0, но португальцы забили дважды в конце встречи и унесли три очка с «Энфилда». В Лиге чемпионов даже дома расслабляться нельзя — «Порто» доказал это наглядно. Клопп вряд ли ожидал такой развязку после уверенного старта."
-  },
   {
    "time": "2026-12-10T21:19:39.818017+00:00",
    "title": "⚽ «Бенфика» ведёт 3:0 над «ОФИ» во втором тайме",
@@ -1309,8 +1306,13 @@
    "time": "2026-12-22T17:57:43.594072+00:00",
    "title": "⚖️ Приговор по делу Маррадоны: невролог — 10 лет, психиатр — 9, медсестры — условно",
    "body": "Аргентинский суд признал виновными шестерых врачей Диего: троих — за убийство с условным умыслом, троих — за неосторожное причинение смерти. Главный невролог Луке, подписавший выписку и организовавший хаотичное домашнее лечение, получил 10 лет колонии и запрет на практику, психиатр Косачова — 9 лет, а две медсестры и координатор ухода отделались условными сроками. Прокуроры назвали уход за 60-летн"
+  },
+  {
+   "time": "2026-12-22T23:48:34.473190+00:00",
+   "title": "🏆 Лацио украла Суперкубок у Интера в Сан-Сиро: первый трофей с 2019 года",
+   "body": "Лацио обыграла Интер 2:1 в Суперкубке Италии благодаря дублю Густава Исаксена и чудо-спасениям Христоса Мандаса у своих ворот. Джед Спэнс забил свой первый гол за «Интер» на 76-й минуте, но поздний напор хозяев разбился о стойкость гостей. «Орлы» завоевали первый трофей с 2019 года, отомстив за поражение в финале Кубка Италии в мае."
   }
  ],
- "last_post": "2026-12-22T17:57:43.594091+00:00",
+ "last_post": "2026-12-22T23:48:34.473204+00:00",
  "limit_day": "2026-10-25"
 }
