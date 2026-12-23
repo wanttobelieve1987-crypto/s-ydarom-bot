@@ -532,7 +532,8 @@
   "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
   "https://www.lequipe.fr/Football/Actualites/L-audience-en-appel-de-manchester-city-est-terminee-le-verdict-attendu-en-janvier/1752616#at_medium=RSS_feeds",
   "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-  "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen"
+  "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen",
+  "https://www.lequipe.fr/Football/Article/Fan-de-neymar-protege-d-unai-emery-et-redoutable-d-efficacite-avec-aston-villa-qui-est-alysson-meilleur-buteur-de-premier-league-depuis-le-1er-novembre/1752756#at_medium=RSS_feeds"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1067,10 +1068,10 @@
   "alysson double helps 10 man villa beat chelsea to extend unbeaten run",
   "l audience en appel de manchester city est terminée le verdict attendu en janvier",
   "six members of diego maradona s medical team convicted over footballer s death",
-  "gustav isaksen double fires lazio to supercoppa glory against inter"
+  "gustav isaksen double fires lazio to supercoppa glory against inter",
+  "fan de neymar protégé d unai emery et redoutable d efficacité avec aston villa qui est alysson meilleur buteur de premier league depuis le 1er novembre"
  ],
  "recent": [
-  "⚽ «Бенфика» ведёт 3:0 над «ОФИ» во втором тайме",
   "⚽ Пепи вступил в историю «ПСВ» юбилейным голом: 50-й забитый через Облака в 85-й минуте спас ничью с «Атлетико» (1:1)",
   "😔 Помощник Клемента плакал за рулём: диагноз друга и безумный график Норвича",
   "⚽ Англия поставила антирекорд: 9 команд — 0 побед в Европе",
@@ -1109,14 +1110,10 @@
   "⚽ «Астон Вилла» в десятке обыграл «Челси» и удлинил серию до 12 матчей",
   "⚖️ Апелляция «Сити» окончена: вердикт по финансам — в январе",
   "⚖️ Приговор по делу Маррадоны: невролог — 10 лет, психиатр — 9, медсестры — условно",
-  "🏆 Лацио украла Суперкубок у Интера в Сан-Сиро: первый трофей с 2019 года"
+  "🏆 Лацио украла Суперкубок у Интера в Сан-Сиро: первый трофей с 2019 года",
+  "⚡ 20-летний Эйлисон разгромил «Челси» и возглавил гонку бомбардиров АПЛ с ноября"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-10T21:19:39.818017+00:00",
-   "title": "⚽ «Бенфика» ведёт 3:0 над «ОФИ» во втором тайме",
-   "body": "Лисабонцы уверенно контролируют матч 6-го тура против кретского «ОФИ» — счёт 3:0 уже во втором тайме. «Орлы» не дают грекам ни шанса, а фанаты ждут, не раздует ли «Бенфика» счёт до разгромных размеров. 🦅"
-  },
   {
    "time": "2026-12-11T00:00:47.897463+00:00",
    "title": "⚽ Пепи вступил в историю «ПСВ» юбилейным голом: 50-й забитый через Облака в 85-й минуте спас ничью с «Атлетико» (1:1)",
@@ -1311,8 +1308,13 @@
    "time": "2026-12-22T23:48:34.473190+00:00",
    "title": "🏆 Лацио украла Суперкубок у Интера в Сан-Сиро: первый трофей с 2019 года",
    "body": "Лацио обыграла Интер 2:1 в Суперкубке Италии благодаря дублю Густава Исаксена и чудо-спасениям Христоса Мандаса у своих ворот. Джед Спэнс забил свой первый гол за «Интер» на 76-й минуте, но поздний напор хозяев разбился о стойкость гостей. «Орлы» завоевали первый трофей с 2019 года, отомстив за поражение в финале Кубка Италии в мае."
+  },
+  {
+   "time": "2026-12-23T07:11:15.453967+00:00",
+   "title": "⚡ 20-летний Эйлисон разгромил «Челси» и возглавил гонку бомбардиров АПЛ с ноября",
+   "body": "20-летний Эйлисон оформил дубль в ворота «Челси» на «Стэмфорд Бридже» — «Астон Вилла» выиграла 2:0, и форвард набрал 8 голов с 1 ноября, опередив всех в премьер-лиге за этот период. Недорогая находка Унаи Эмери, фанат Неймара, оказалась смертоноснее всех ожиданий: его эффективность превзошла даже смелые планы клуба. «Синие» пока не придумали, как остановить этого парня. 🔥"
   }
  ],
- "last_post": "2026-12-22T23:48:34.473204+00:00",
+ "last_post": "2026-12-23T07:11:15.453983+00:00",
  "limit_day": "2026-10-25"
 }
