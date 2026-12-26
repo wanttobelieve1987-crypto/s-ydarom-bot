@@ -534,7 +534,8 @@
   "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
   "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen",
   "https://www.lequipe.fr/Football/Article/Fan-de-neymar-protege-d-unai-emery-et-redoutable-d-efficacite-avec-aston-villa-qui-est-alysson-meilleur-buteur-de-premier-league-depuis-le-1er-novembre/1752756#at_medium=RSS_feeds",
-  "https://nos.nl/l/2645343"
+  "https://nos.nl/l/2645343",
+  "https://www.scotsman.com/sport/football/celtic/latest-celtic-news/celtic-handed-pluto-transfer-dossier-as-martin-oneill-confirms-signings-inroads-9525502"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1071,10 +1072,10 @@
   "six members of diego maradona s medical team convicted over footballer s death",
   "gustav isaksen double fires lazio to supercoppa glory against inter",
   "fan de neymar protégé d unai emery et redoutable d efficacité avec aston villa qui est alysson meilleur buteur de premier league depuis le 1er novembre",
-  "pascal jansen nieuwe hoofdtrainer van feyenoord"
+  "pascal jansen nieuwe hoofdtrainer van feyenoord",
+  "celtic handed pluto transfer dossier as martin o neill confirms signings inroads"
  ],
  "recent": [
-  "😔 Помощник Клемента плакал за рулём: диагноз друга и безумный график Норвича",
   "⚽ Англия поставила антирекорд: 9 команд — 0 побед в Европе",
   "🧤 Ллорис ушёл на пенсию: капитан чемпионов мира 2018 года повесил перчатки на гвоздь в 39 лет",
   "🕵️‍♂️ 54 встречи за 9 лет: что обсуждал мэр Манчестера с хозяевами Сити?",
@@ -1113,14 +1114,10 @@
   "⚖️ Приговор по делу Маррадоны: невролог — 10 лет, психиатр — 9, медсестры — условно",
   "🏆 Лацио украла Суперкубок у Интера в Сан-Сиро: первый трофей с 2019 года",
   "⚡ 20-летний Эйлисон разгромил «Челси» и возглавил гонку бомбардиров АПЛ с ноября",
-  "⚽ «Фейеноорд» подписал Янсена до середины 2028-го. Что он получил в наследство?"
+  "⚽ «Фейеноорд» подписал Янсена до середины 2028-го. Что он получил в наследство?",
+  "🤖 «Селтик» ставит на математику?"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-11T11:09:13.505912+00:00",
-   "title": "😔 Помощник Клемента плакал за рулём: диагноз друга и безумный график Норвича",
-   "body": "Ассистент «Норвича» Стефан ван дер Хейден признался: после видеозвонка с Филлипом Клементом, у которого обнаружили рак поджелудочной железы, он не мог остановить слёзы по дороге на утреннюю тренировку. Ещё недавно бельгиец чувствовал себя отлично, а теперь уже готовится к химиотерапии — контраст шокировал весь тренерский штаб. «Канарейки» (14-е место в Чемпионшипе) ждут пять матчей за 20 дней до Н"
-  },
   {
    "time": "2026-12-11T16:21:03.490144+00:00",
    "title": "⚽ Англия поставила антирекорд: 9 команд — 0 побед в Европе",
@@ -1315,8 +1312,13 @@
    "time": "2026-12-25T23:28:19.379934+00:00",
    "title": "⚽ «Фейеноорд» подписал Янсена до середины 2028-го. Что он получил в наследство?",
    "body": "«Фейеноорд» нашёл нового главного тренера: 53-летний Паскаль Янсен, тренировавший «АЗ», «Ференцварош» и «Нью-Йорк Сити», подписал контракт до середины 2028 года. Он сменил Джованни ван Бронкхорста, самого титулованного тренера в истории клуба: последней каплей для него стало поражение 6:5 от «Гронингена», а и.о. Сипке Хюлсхофф напоследок уступил дома «Твенте» 1:4. Наследство — то ещё: шестое место"
+  },
+  {
+   "time": "2026-12-26T03:23:23.706739+00:00",
+   "title": "🤖 «Селтик» ставит на математику?",
+   "body": "Мартин О’Нил решил усилить работу скаутов и привлек компанию Pluto Data Analytics. Теперь клуб надеется, что цифровые досье помогут найти нужных игроков к открытию зимнего трансферного окна 5 января. Пока «Рейнджерс» забирают всё внимание прессы, чемпионы скромно отстают от них всего на два очка и делают ставку на данные 📈"
   }
  ],
- "last_post": "2026-12-25T23:28:19.379952+00:00",
+ "last_post": "2026-12-26T03:23:23.706759+00:00",
  "limit_day": "2026-10-25"
 }
