@@ -540,7 +540,8 @@
   "https://www.kicker.de/villa-gegen-leeds-2026-premier-league-5213430/spielbericht#omrss",
   "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
   "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-  "https://www.football365.com/news/erling-haaland-ridiculous-stats-half-decent-start-premier-league-life"
+  "https://www.football365.com/news/erling-haaland-ridiculous-stats-half-decent-start-premier-league-life",
+  "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1083,10 +1084,10 @@
   "manzambis außenrist assist und gruevs blackout villa schlägt farkes leeds",
   "liverpool left fuming as john egan earns hull point with controversial equaliser",
   "doku spares donnarumma s blushes as man city beat newcastle",
-  "the ridiculous stats of erling haaland more premier league goals than hasselbaink and son heung min"
+  "the ridiculous stats of erling haaland more premier league goals than hasselbaink and son heung min",
+  "joão pedro hits hat trick but succumbs to injury again as chelsea beat coventry"
  ],
  "recent": [
-  "😭 Силва расплакался на эфире: «Евро-2024» сломал беньфикиста сильнее любого форварда",
   "⚡ Лацио укусила Рому в дерби и ушла на +6",
   "⚽ Дно лиги ударило по вершине: «Кристал Пэлас» обыграл «Манчестер Юнайтед»",
   "🏆 МакИннес выиграл первый кубок: «Рейнджерс» 3:1 «Хибс» и красная за тираду на судью",
@@ -1125,14 +1126,10 @@
   "⚽️ «Астон Вилла» разгромила «Лидс» 2:0 и стартовала в День Бокса",
   "«Ливерпуль» в ярости: спорный гол Игана принёс «Халлу» ничью",
   "⚽ Доку выручил Доннарумму: «Сити» обыграл «Ньюкасл» — 2:1",
-  "⚽ Холанд настрелял в АПЛ больше, чем Роналду, Дрогба и Сон за всю карьеру"
+  "⚽ Холанд настрелял в АПЛ больше, чем Роналду, Дрогба и Сон за всю карьеру",
+  "😢 Хет-трик со слезами: Жуан Педро забил три и снова травмировался"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-13T09:18:57.244850+00:00",
-   "title": "😭 Силва расплакался на эфире: «Евро-2024» сломал беньфикиста сильнее любого форварда",
-   "body": "Субдиректор Record Витор Пинто в «Record na Hora» разобрал интервью Антониу Силвы Canal 11: бывший стопер «Бенфики» признался, что критика после Евро довела его до слёз, а семью поставила на край. Признался: турнир давил сильнее любого форварда. В открытой части материала — только эмоции, про будущее защитника ни слова."
-  },
   {
    "time": "2026-12-13T14:27:38.629399+00:00",
    "title": "⚡ Лацио укусила Рому в дерби и ушла на +6",
@@ -1327,8 +1324,13 @@
    "time": "2026-12-27T07:08:45.510467+00:00",
    "title": "⚽ Холанд настрелял в АПЛ больше, чем Роналду, Дрогба и Сон за всю карьеру",
    "body": "Football365 в ужасе: стоило начать собирать безумную статистику Холанда — и теперь её придётся обновлять чуть ли не после каждого тура, пока норвежец не остановится. А он не собирается: до 50 голов в АПЛ добрался за 48 матчей (Энди Коул — за 65, Ширер — за 66), а сотню голов покорил за 111 игр против 124 у Ширера и 141 у Кейна. В дебютном сезоне за «Сити» выбил 36 мячей в 35 матчах, переписав реко"
+  },
+  {
+   "time": "2026-12-27T16:36:26.127276+00:00",
+   "title": "😢 Хет-трик со слезами: Жуан Педро забил три и снова травмировался",
+   "body": "Жуан Педро вернулся в стартовый состав Челси и устроил Ковентри мастер-класс по завершению: хет-трик, причём все три его удара в створ стали голами. Правда, через пару минут после третьего бразилец снова слёг — медицинская помощь, короткий разговор с Хаби Алонсо и марш в подтрибунку, ведь два месяца без него дались Челси ох как тяжело. Цифра для ценителей: шестой, седьмой и восьмой голы в сезоне —"
   }
  ],
- "last_post": "2026-12-27T07:08:45.510483+00:00",
+ "last_post": "2026-12-27T16:36:26.127303+00:00",
  "limit_day": "2026-10-25"
 }
