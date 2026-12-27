@@ -538,7 +538,8 @@
   "https://www.scotsman.com/sport/football/celtic/latest-celtic-news/celtic-handed-pluto-transfer-dossier-as-martin-oneill-confirms-signings-inroads-9525502",
   "https://www.record.pt/multimedia/videos/detalhe/do-benfica-sporting-a-premier-league-que-jogos-de-futebol-pode-seguir-entre-o-natal-e-a-passagem-de-ano",
   "https://www.kicker.de/villa-gegen-leeds-2026-premier-league-5213430/spielbericht#omrss",
-  "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report"
+  "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+  "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1079,10 +1080,10 @@
   "celtic handed pluto transfer dossier as martin o neill confirms signings inroads",
   "do benfica sporting à premier league que jogos de futebol pode seguir entre o natal e a passagem de ano",
   "manzambis außenrist assist und gruevs blackout villa schlägt farkes leeds",
-  "liverpool left fuming as john egan earns hull point with controversial equaliser"
+  "liverpool left fuming as john egan earns hull point with controversial equaliser",
+  "doku spares donnarumma s blushes as man city beat newcastle"
  ],
  "recent": [
-  "⚽ «Сити» — «Челси» 3:3: Мареска получил по заслугам за «развод» пантомиму с автоголом и VAR",
   "⚽ Залазар с лавки хет-триком раздавил «Жил Висенте» в Барселосе",
   "😭 Силва расплакался на эфире: «Евро-2024» сломал беньфикиста сильнее любого форварда",
   "⚡ Лацио укусила Рому в дерби и ушла на +6",
@@ -1121,14 +1122,10 @@
   "🤖 «Селтик» ставит на математику?",
   "⚽ Футбол между праздниками: главные матчи с 26 декабря по 3 января",
   "⚽️ «Астон Вилла» разгромила «Лидс» 2:0 и стартовала в День Бокса",
-  "«Ливерпуль» в ярости: спорный гол Игана принёс «Халлу» ничью"
+  "«Ливерпуль» в ярости: спорный гол Игана принёс «Халлу» ничью",
+  "⚽ Доку выручил Доннарумму: «Сити» обыграл «Ньюкасл» — 2:1"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-12T21:02:02.524433+00:00",
-   "title": "⚽ «Сити» — «Челси» 3:3: Мареска получил по заслугам за «развод» пантомиму с автоголом и VAR",
-   "body": "Энцо Мареска назвал уход из «Челси» разводом, а новая семья в лице «Сити» устраивала бывшей пантомиму на 3:3 с VAR-проверкой смешного автогола после столкновения двух игроков. Хозяева провалили первый тайм, пропустив быстрый фрикик и гол Колвилла от передачи Нето, но Хааланд и дебютант Ндиайе перевернули игру после перерыва. Роджерс и Палмер ответили за «Челси», а в финале Эмильяно Мартинес спас «"
-  },
   {
    "time": "2026-12-13T01:08:40.015379+00:00",
    "title": "⚽ Залазар с лавки хет-триком раздавил «Жил Висенте» в Барселосе",
@@ -1323,8 +1320,13 @@
    "time": "2026-12-26T21:08:18.292180+00:00",
    "title": "«Ливерпуль» в ярости: спорный гол Игана принёс «Халлу» ничью",
    "body": "«Ливерпуль» увёз из Халла ничью 1:1 и испорченное настроение: Мак Аллистер головой замкнул угловой Собослаи, но Джон Иган после навеса Сорбы Томаса сравнял счёт. Гол вышел спорным — в момент атаки Джо Гомес лечился за полем после травмы, из-за чего наставник гостей Ираола рвал и метал, а его защитники тем временем подарили Игану слишком много свободы. Красные по-прежнему не выигрывают в Хамберсайд"
+  },
+  {
+   "time": "2026-12-27T00:39:53.905144+00:00",
+   "title": "⚽ Доку выручил Доннарумму: «Сити» обыграл «Ньюкасл» — 2:1",
+   "body": "«Манчестер Сити» на выезде взял верх над «Ньюкаслом» — 2:1, но без нервотрёпки не обошлось: Джанлуиджи Доннарумма снова начудил в воротах. Спасителем стал Жереми Доку — его шикарный кручёный удар перечеркнул ляп Доннаруммы и спас итальянца от конфуза. Для «Сити» это вторая победа подряд в АПЛ — впервые с октября, так что кризисные заголовки можно пока отложить."
   }
  ],
- "last_post": "2026-12-26T21:08:18.292196+00:00",
+ "last_post": "2026-12-27T00:39:53.905160+00:00",
  "limit_day": "2026-10-25"
 }
