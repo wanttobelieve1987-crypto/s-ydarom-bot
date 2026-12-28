@@ -542,7 +542,8 @@
   "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
   "https://www.football365.com/news/erling-haaland-ridiculous-stats-half-decent-start-premier-league-life",
   "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
-  "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league"
+  "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+  "https://www.dailyrecord.co.uk/sport/football/football-news/rangers-penalty-controversy-flagged-premier-38017917"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1087,10 +1088,10 @@
   "doku spares donnarumma s blushes as man city beat newcastle",
   "the ridiculous stats of erling haaland more premier league goals than hasselbaink and son heung min",
   "joão pedro hits hat trick but succumbs to injury again as chelsea beat coventry",
-  "mikel arteta says arsenal need to look in the mirror after crystal palace draw"
+  "mikel arteta says arsenal need to look in the mirror after crystal palace draw",
+  "rangers penalty controversy flagged by premier league panel as var threshold probed by ex ref"
  ],
  "recent": [
-  "⚽ Дно лиги ударило по вершине: «Кристал Пэлас» обыграл «Манчестер Юнайтед»",
   "🏆 МакИннес выиграл первый кубок: «Рейнджерс» 3:1 «Хибс» и красная за тираду на судью",
   "💎 Лапорта отбился от 250 млн за Ямаля: «он бесценен, а Халанд ушёл в Сити»",
   "🐯 Кинский подарил гол, Кудус — пенальти: «Халл» в топ-6 за 50 тысяч фунтов",
@@ -1129,14 +1130,10 @@
   "⚽ Доку выручил Доннарумму: «Сити» обыграл «Ньюкасл» — 2:1",
   "⚽ Холанд настрелял в АПЛ больше, чем Роналду, Дрогба и Сон за всю карьеру",
   "😢 Хет-трик со слезами: Жуан Педро забил три и снова травмировался",
-  "🔍 «Арсенал»: Артета зовёт смотреть в зеркало после ничьей с «Кристал Пэлас»"
+  "🔍 «Арсенал»: Артета зовёт смотреть в зеркало после ничьей с «Кристал Пэлас»",
+  "⚽️ VAR отменил пенальти у «Рейнджерс»: спорный момент у Килморнака"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-14T01:20:49.005141+00:00",
-   "title": "⚽ Дно лиги ударило по вершине: «Кристал Пэлас» обыграл «Манчестер Юнайтед»",
-   "body": "«Кристал Пэлас», прибитый гвоздями к дну АПЛ, уронил «Манчестер Юнайтед» на «Селхерст-Парке» — 2:1, дубль Матеты и 8 баллов в судейке. У гостей только Хевин выбился на «четвёрку», Далот по BBC «растворился в унылости», а Зиркзе ограничился шестеркой и упущенным голевым моментом. Юнайтед проигрывает там, где обязан брать очки, и это уже похоже на системный кризис."
-  },
   {
    "time": "2026-12-14T05:39:42.235140+00:00",
    "title": "🏆 МакИннес выиграл первый кубок: «Рейнджерс» 3:1 «Хибс» и красная за тираду на судью",
@@ -1331,8 +1328,13 @@
    "time": "2026-12-28T08:12:30.091850+00:00",
    "title": "🔍 «Арсенал»: Артета зовёт смотреть в зеркало после ничьей с «Кристал Пэлас»",
    "body": "«Арсенал» сам виноват в ничьей с борющимся за выживание «Кристал Пэлас» — Микел Артета призвал смотреть в зеркало («Мы недостаточно хорошо защищались, и они забили»), ведь отрыв в таблице сократился до четырёх очков. Кай Хаверц за 19 минут до конца открыл счёт, но наставник «Кристал Пэлас» Томас Франк уверен, что гол нужно было отменять из-за игры рукой («ясно, что мяч попал ему в руку»), и потреб"
+  },
+  {
+   "time": "2026-12-28T20:12:00.133942+00:00",
+   "title": "⚽️ VAR отменил пенальти у «Рейнджерс»: спорный момент у Килморнака",
+   "body": "Нападающий «Рейнджерс» Райан Нейдори после столкновения с цент-бэком «Килморнака» МДЖ Камсон-Камара судья назначил пенальти, но VAR отправил судью Дэвид Дикинсон на монитор, из-за чего пенальти отменили; при этом «Лайт Блюз» вели 1:0, а в финале выиграли 4:1, и отменённый эпизод не изменил итоговый счёт. На шоу Ref Watch на Sky Sports бывший судья Дермот Галлен с группой бывших звёзд Премьер-лиги "
   }
  ],
- "last_post": "2026-12-28T08:12:30.091865+00:00",
+ "last_post": "2026-12-28T20:12:00.133955+00:00",
  "limit_day": "2026-10-25"
 }
