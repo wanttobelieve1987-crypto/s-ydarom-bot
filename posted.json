@@ -541,7 +541,8 @@
   "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
   "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
   "https://www.football365.com/news/erling-haaland-ridiculous-stats-half-decent-start-premier-league-life",
-  "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report"
+  "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+  "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1085,10 +1086,10 @@
   "liverpool left fuming as john egan earns hull point with controversial equaliser",
   "doku spares donnarumma s blushes as man city beat newcastle",
   "the ridiculous stats of erling haaland more premier league goals than hasselbaink and son heung min",
-  "joão pedro hits hat trick but succumbs to injury again as chelsea beat coventry"
+  "joão pedro hits hat trick but succumbs to injury again as chelsea beat coventry",
+  "mikel arteta says arsenal need to look in the mirror after crystal palace draw"
  ],
  "recent": [
-  "⚡ Лацио укусила Рому в дерби и ушла на +6",
   "⚽ Дно лиги ударило по вершине: «Кристал Пэлас» обыграл «Манчестер Юнайтед»",
   "🏆 МакИннес выиграл первый кубок: «Рейнджерс» 3:1 «Хибс» и красная за тираду на судью",
   "💎 Лапорта отбился от 250 млн за Ямаля: «он бесценен, а Халанд ушёл в Сити»",
@@ -1127,14 +1128,10 @@
   "«Ливерпуль» в ярости: спорный гол Игана принёс «Халлу» ничью",
   "⚽ Доку выручил Доннарумму: «Сити» обыграл «Ньюкасл» — 2:1",
   "⚽ Холанд настрелял в АПЛ больше, чем Роналду, Дрогба и Сон за всю карьеру",
-  "😢 Хет-трик со слезами: Жуан Педро забил три и снова травмировался"
+  "😢 Хет-трик со слезами: Жуан Педро забил три и снова травмировался",
+  "🔍 «Арсенал»: Артета зовёт смотреть в зеркало после ничьей с «Кристал Пэлас»"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-13T14:27:38.629399+00:00",
-   "title": "⚡ Лацио укусила Рому в дерби и ушла на +6",
-   "body": "Неуязвимые «орлы» Гаттузо выстояли в жарком дерби с «Ромой» 2:1 и, пока «Интер» с «Миланом» лишь готовятся к старту, уже обеспечили себе шесть очков опережения. В сезоне Лацио отказывается проигрывать — ноль поражений и лидерство, пахнущее новогодним подарком для фанатов. Гаттузо, кажется, привез в Рим не только характер, но и рецепт неуязвимости."
-  },
   {
    "time": "2026-12-14T01:20:49.005141+00:00",
    "title": "⚽ Дно лиги ударило по вершине: «Кристал Пэлас» обыграл «Манчестер Юнайтед»",
@@ -1329,8 +1326,13 @@
    "time": "2026-12-27T16:36:26.127276+00:00",
    "title": "😢 Хет-трик со слезами: Жуан Педро забил три и снова травмировался",
    "body": "Жуан Педро вернулся в стартовый состав Челси и устроил Ковентри мастер-класс по завершению: хет-трик, причём все три его удара в створ стали голами. Правда, через пару минут после третьего бразилец снова слёг — медицинская помощь, короткий разговор с Хаби Алонсо и марш в подтрибунку, ведь два месяца без него дались Челси ох как тяжело. Цифра для ценителей: шестой, седьмой и восьмой голы в сезоне —"
+  },
+  {
+   "time": "2026-12-28T08:12:30.091850+00:00",
+   "title": "🔍 «Арсенал»: Артета зовёт смотреть в зеркало после ничьей с «Кристал Пэлас»",
+   "body": "«Арсенал» сам виноват в ничьей с борющимся за выживание «Кристал Пэлас» — Микел Артета призвал смотреть в зеркало («Мы недостаточно хорошо защищались, и они забили»), ведь отрыв в таблице сократился до четырёх очков. Кай Хаверц за 19 минут до конца открыл счёт, но наставник «Кристал Пэлас» Томас Франк уверен, что гол нужно было отменять из-за игры рукой («ясно, что мяч попал ему в руку»), и потреб"
   }
  ],
- "last_post": "2026-12-27T16:36:26.127303+00:00",
+ "last_post": "2026-12-28T08:12:30.091865+00:00",
  "limit_day": "2026-10-25"
 }
