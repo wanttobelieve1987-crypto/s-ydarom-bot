@@ -544,7 +544,8 @@
   "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
   "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
   "https://www.dailyrecord.co.uk/sport/football/football-news/rangers-penalty-controversy-flagged-premier-38017917",
-  "https://www.lequipe.fr/Football/Article/Devenu-second-role-a-manchester-city-peu-en-confiance-avec-son-entraineur-rayan-cherki-s-interroge-sur-son-avenir/1753591#at_medium=RSS_feeds"
+  "https://www.lequipe.fr/Football/Article/Devenu-second-role-a-manchester-city-peu-en-confiance-avec-son-entraineur-rayan-cherki-s-interroge-sur-son-avenir/1753591#at_medium=RSS_feeds",
+  "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1091,10 +1092,10 @@
   "joão pedro hits hat trick but succumbs to injury again as chelsea beat coventry",
   "mikel arteta says arsenal need to look in the mirror after crystal palace draw",
   "rangers penalty controversy flagged by premier league panel as var threshold probed by ex ref",
-  "devenu second rôle à manchester city peu en confiance avec son entraîneur enzo maresca rayan cherki s interroge sur son avenir"
+  "devenu second rôle à manchester city peu en confiance avec son entraîneur enzo maresca rayan cherki s interroge sur son avenir",
+  "man city s donnarumma dropped for everton game"
  ],
  "recent": [
-  "💎 Лапорта отбился от 250 млн за Ямаля: «он бесценен, а Халанд ушёл в Сити»",
   "🐯 Кинский подарил гол, Кудус — пенальти: «Халл» в топ-6 за 50 тысяч фунтов",
   "🏴‍☠️ Ван Бронкхорст ушёл красиво, но 12 очков за месяц не вернёшь",
   "🟢 Канселу раздал три ассиста и улетел под душ за пародию на оптометриста",
@@ -1133,14 +1134,10 @@
   "😢 Хет-трик со слезами: Жуан Педро забил три и снова травмировался",
   "🔍 «Арсенал»: Артета зовёт смотреть в зеркало после ничьей с «Кристал Пэлас»",
   "⚽️ VAR отменил пенальти у «Рейнджерс»: спорный момент у Килморнака",
-  "😏 Черки во втором составе: спор о будущем"
+  "😏 Черки во втором составе: спор о будущем",
+  "⚽ Доннарумма на скамейке: Мареска устал от «глупых голов» и ставит Рулли"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-14T16:24:15.499333+00:00",
-   "title": "💎 Лапорта отбился от 250 млн за Ямаля: «он бесценен, а Халанд ушёл в Сити»",
-   "body": "Жоан Лапорта признался: «Барселона» отклонила предложение ПСЖ в 250 миллионов евро за 19-летнего Ямаля, назвав его «бесценным» — так звучит отказ от денег, когда игрок стратегически важен. Халанда в 2022-м тоже хотели в Камп Ноу, но «Сити» перебила петродолларами, а Лаутаро Мартинес остался в «Интере», потому что Маротта повесил трубку быстрее, чем Лапорта успел сказать «трансфер». Зато Рафинья по"
-  },
   {
    "time": "2026-12-15T03:32:35.228949+00:00",
    "title": "🐯 Кинский подарил гол, Кудус — пенальти: «Халл» в топ-6 за 50 тысяч фунтов",
@@ -1335,8 +1332,13 @@
    "time": "2026-12-29T03:49:28.267720+00:00",
    "title": "😏 Черки во втором составе: спор о будущем",
    "body": "Французский полузащитник Раян Черки, ставший вторым составом в Манчестер Сити, мало доверяет Энцо Марешке и сомневается в своём будущем. При этом он, тем не менее, показывал хорошие последние появления. Отношения между Энцо Марешкой и Черки не выглядят ухоженными после коротких зимних каникул."
+  },
+  {
+   "time": "2026-12-29T21:48:12.846476+00:00",
+   "title": "⚽ Доннарумма на скамейке: Мареска устал от «глупых голов» и ставит Рулли",
+   "body": "Джанлуиджи Доннарумма, допустивший уже шесть ошибок, приведших к голам — антирекорд Премьер-лиги, — оставлен на скамейке за «Сити» в матче у «Эвертона», а дебют в чемпионате в 34 года делает Херонимо Рулли. Мареска ещё недавно отвечал «Джиджио плюс десять» на вопрос о конкуренции, но промах против «Ньюкасла» стал последней каплей: тренер признал, что вратарю нужен «отдых», ссылаясь на прецедент с "
   }
  ],
- "last_post": "2026-12-29T03:49:28.267737+00:00",
+ "last_post": "2026-12-29T21:48:12.846491+00:00",
  "limit_day": "2026-10-25"
 }
