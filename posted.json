@@ -545,7 +545,8 @@
   "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
   "https://www.dailyrecord.co.uk/sport/football/football-news/rangers-penalty-controversy-flagged-premier-38017917",
   "https://www.lequipe.fr/Football/Article/Devenu-second-role-a-manchester-city-peu-en-confiance-avec-son-entraineur-rayan-cherki-s-interroge-sur-son-avenir/1753591#at_medium=RSS_feeds",
-  "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1093,10 +1094,10 @@
   "mikel arteta says arsenal need to look in the mirror after crystal palace draw",
   "rangers penalty controversy flagged by premier league panel as var threshold probed by ex ref",
   "devenu second rôle à manchester city peu en confiance avec son entraîneur enzo maresca rayan cherki s interroge sur son avenir",
-  "man city s donnarumma dropped for everton game"
+  "man city s donnarumma dropped for everton game",
+  "marmoush scores but wasteful spurs draw with brighton"
  ],
  "recent": [
-  "🐯 Кинский подарил гол, Кудус — пенальти: «Халл» в топ-6 за 50 тысяч фунтов",
   "🏴‍☠️ Ван Бронкхорст ушёл красиво, но 12 очков за месяц не вернёшь",
   "🟢 Канселу раздал три ассиста и улетел под душ за пародию на оптометриста",
   "🤔 Нуса выбрал «Арсенал», но «Лейпциг» хочет £84 млн — успеют ли ганнеры?",
@@ -1135,14 +1136,10 @@
   "🔍 «Арсенал»: Артета зовёт смотреть в зеркало после ничьей с «Кристал Пэлас»",
   "⚽️ VAR отменил пенальти у «Рейнджерс»: спорный момент у Килморнака",
   "😏 Черки во втором составе: спор о будущем",
-  "⚽ Доннарумма на скамейке: Мареска устал от «глупых голов» и ставит Рулли"
+  "⚽ Доннарумма на скамейке: Мареска устал от «глупых голов» и ставит Рулли",
+  "⚽ 5 моментов, xG 2.17 и 1:1: «Сперс» мастерски недоделывают"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-15T03:32:35.228949+00:00",
-   "title": "🐯 Кинский подарил гол, Кудус — пенальти: «Халл» в топ-6 за 50 тысяч фунтов",
-   "body": "«Тоттенхэм» приехал в Халл в роли Деда Мороза и ушёл с пустыми руками, подарив «Тиграм» шестое место в АПЛ после 2:0. Кинский невиданной щедростью превратил удар Крукса в автогол, а Кудус зачем-то схватил мяч руками в штрафной — Макберни с точки не промахнулся. Главное открытие сезона — Реган Слейтер за 50 тысяч фунтов и тактика «отдаём мяч, выигрываем матч» (менее 25% владения), которую Якирович "
-  },
   {
    "time": "2026-12-15T13:34:34.365590+00:00",
    "title": "🏴‍☠️ Ван Бронкхорст ушёл красиво, но 12 очков за месяц не вернёшь",
@@ -1337,8 +1334,13 @@
    "time": "2026-12-29T21:48:12.846476+00:00",
    "title": "⚽ Доннарумма на скамейке: Мареска устал от «глупых голов» и ставит Рулли",
    "body": "Джанлуиджи Доннарумма, допустивший уже шесть ошибок, приведших к голам — антирекорд Премьер-лиги, — оставлен на скамейке за «Сити» в матче у «Эвертона», а дебют в чемпионате в 34 года делает Херонимо Рулли. Мареска ещё недавно отвечал «Джиджио плюс десять» на вопрос о конкуренции, но промах против «Ньюкасла» стал последней каплей: тренер признал, что вратарю нужен «отдых», ссылаясь на прецедент с "
+  },
+  {
+   "time": "2026-12-30T03:28:21.492900+00:00",
+   "title": "⚽ 5 моментов, xG 2.17 и 1:1: «Сперс» мастерски недоделывают",
+   "body": "«Тоттенхэм» умудрился не обыграть «Брайтон» дома (1:1): Мармуш ответил на критику Де Зерби ранним голом, но с шести метров отправил штангу — у лондонцев пять чистых моментов и xG 2.17, а эффективность в отпуске. Костулас сравнял после быстрого фрикика Гросса, пока защита хозяев дремала, и «чайки» удержали третье место, а «сперс» уйдут в Новый год в нижней половине таблицы. Кстати, «Тоттенхэм» уже "
   }
  ],
- "last_post": "2026-12-29T21:48:12.846491+00:00",
+ "last_post": "2026-12-30T03:28:21.492913+00:00",
  "limit_day": "2026-10-25"
 }
