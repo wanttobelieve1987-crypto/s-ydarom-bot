@@ -554,7 +554,8 @@
   "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
   "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
   "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
-  "https://sporza.be/nl/2027/01/01/voetballer-arthur-sales-ex-lommel-overleden-twee-weken-na-bot~1798822404575/"
+  "https://sporza.be/nl/2027/01/01/voetballer-arthur-sales-ex-lommel-overleden-twee-weken-na-bot~1798822404575/",
+  "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss"
  ],
  "src_titles": [
   "ever feel you ve been cheated consequences could be profound after manchester city guilty verdict jonathan wilson",
@@ -1111,10 +1112,10 @@
   "jj gabriel seals real madrid move as manchester united get fee and sell on clause",
   "farke signs new leeds contract",
   "everton bid 29m to trigger roberto fernández s buyout clause at espanyol",
-  "voetballer arthur sales ex lommel overleden twee weken na botsing met ploegmaat op training"
+  "voetballer arthur sales ex lommel overleden twee weken na botsing met ploegmaat op training",
+  "leeds beat struggling everton to jump into top four"
  ],
  "recent": [
-  "😅 Жоржиньо обманул систему: 4 месяца вместо 4 лет за диуретик",
   "🚔 Инс с руля — на скамью подсудимых: 53 матча за Англию закончились обвинением в драке с полицейским",
   "🔴 «Аякс» в меньшинстве вел 1:0 до 80-й минуты, а потом отдал «Хетафе» матч 1:2",
   "🇧🇪 Гент в плей-офф, Синт-Трауидден в 1/8: бельгийское дерби в Conference League?",
@@ -1153,14 +1154,10 @@
   "💷 «МЮ» отпустил 16-летнего снайпера в «Реал» за £300к+ и процент с перепродажи",
   "⚽ Фарке продлил контракт с «Лидсом» до 2029 года: от вылета в топ-5 за 2,5 года",
   "⚽ Эвертон активировал отступную за Фернандеса — у Мойеса 18 полевых и сырой Барри",
-  "💔 Трагедия в «Мамелоди Сандаунс»: ушел из жизни Артур Сэйлс"
+  "💔 Трагедия в «Мамелоди Сандаунс»: ушел из жизни Артур Сэйлс",
+  "⚽ «Лидс» разобрался с «Эвертоном» и ворвался в топ-4"
  ],
  "day_posts": [
-  {
-   "time": "2026-12-17T11:39:30.956923+00:00",
-   "title": "😅 Жоржиньо обманул систему: 4 месяца вместо 4 лет за диуретик",
-   "body": "Жоржиньо, бывший капитан Италии и игрок «Фламенго», отделался всего четырьмя месяцами дисквалификации за провальный допинг-тест перед полуфиналом Либертадореса — грозило до четырёх лет, пишет GE Globo. В пробы попал запрещённый мочегонный (по версии ВАДА он маскирует стимуляторы), но дисквалификационная комиссия купила версию об отсутствии спортивного преимущества. Решение уже вступило в силу, но "
-  },
   {
    "time": "2026-12-17T21:29:52.342700+00:00",
    "title": "🚔 Инс с руля — на скамью подсудимых: 53 матча за Англию закончились обвинением в драке с полицейским",
@@ -1355,8 +1352,13 @@
    "time": "2027-01-01T17:17:58.887278+00:00",
    "title": "💔 Трагедия в «Мамелоди Сандаунс»: ушел из жизни Артур Сэйлс",
    "body": "Футбол наносит сокрушительный удар: 24-летний бразильский форвард «Мамелоди Сандаунс» Артур Сэйлс скончался спустя две недели после тяжелой травмы головы на тренировке. Еще три дня назад футболист выходил на замену в матче International Cup против ПСЖ, а до перехода в ЮАР он провел 41 матч за бельгийский «Ломмель». Это уже вторая смерть в рядах клуба за последние полгода — ранее, прошлым летом, не"
+  },
+  {
+   "time": "2027-01-02T00:38:11.765023+00:00",
+   "title": "⚽ «Лидс» разобрался с «Эвертоном» и ворвался в топ-4",
+   "body": "«Лидс» лёгкой победой над тонущим «Эвертоном» забрался на четвёртое место АПЛ, усиливая давление на Моуэса. Кальверт-Луин отметился голом в ворота бывшего клуба — теперь он делает это уже в составе «павлинов». «Эвертон» копит проблемы, а йоркширцы неожиданно очутились в зоне Лиги чемпионов."
   }
  ],
- "last_post": "2027-01-01T17:17:58.887298+00:00",
+ "last_post": "2027-01-02T00:38:11.765041+00:00",
  "limit_day": "2026-10-25"
 }
